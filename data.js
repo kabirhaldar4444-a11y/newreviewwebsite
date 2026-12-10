@@ -14,7 +14,9 @@ const sources = {
   elSeifSite: ['El Seif Engineering Contracting · Official Portfolio', 'https://www.el-seif.com.sa/'],
   kajimaSite: ['Kajima Corporation · Global Projects & Disclosures', 'https://www.kajima.co.jp/english/'],
   shimizuSite: ['Shimizu Corporation · Official Project Portfolio', 'https://www.shimz.co.jp/en/'],
-  obayashiSite: ['Obayashi Corporation · Global Projects & IR Reports', 'https://www.obayashi.co.jp/en/']
+  obayashiSite: ['Obayashi Corporation · Global Projects & IR Reports', 'https://www.obayashi.co.jp/en/'],
+  clarkMou: ['Clark Asia · MoHUA MoU & India Partnerships Document Center', 'https://www.clark-asia.com/about/india-partnerships'],
+  clarkPortfolio: ['Clark Asia · Official Project Portfolio', 'https://www.clark-asia.com/our-work/projects']
 };
 
 const companies = [
@@ -33,14 +35,30 @@ const companies = [
     role: 'Executes complex civil engineering, mechanised tunnelling on the Lyon–Turin base tunnel, HS2 railway viaducts, port access works, and healthcare facilities across France, Poland, the Czech Republic, and the UK.',
     sources: ['vinciSite'],
     portfolio: [
-      { name: 'Sinfonia Varsovia Symphony Hall', location: 'Warsaw, Poland', details: 'Major concert hall development', status: 'Awarded 2026', phase: 'ongoing', sector: 'Cultural', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sinfonia_Varsovia_headquarters_in_Warsaw.jpg?width=800', fallback: 'assets/skytree.webp', label: 'Sinfonia Varsovia Campus, Warsaw' },
-      { name: 'New Reims Hospital – Second Building', location: 'Reims, France', details: 'Healthcare infrastructure', status: 'Awarded 2026', phase: 'ongoing', sector: 'Healthcare', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/CHU_de_Reims_-_H%C3%B4pital_Robert-Debr%C3%A9.jpg?width=800', fallback: 'assets/laguardia.jpg', label: 'Reims University Hospital Campus' },
-      { name: 'D11 Motorway – Final Section', location: 'Czech Republic', details: '20 km motorway and 31 bridges', status: 'Ongoing per schedule', phase: 'ongoing', sector: 'Highways', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Highway_D11,_Czech_Republic.jpg?width=800', fallback: 'assets/atal.webp', label: 'D11 Motorway Corridor, Czech Republic' },
-      { name: 'Lyon–Turin Railway Tunnel', location: 'France–Italy', details: 'Cross-border railway tunnel', status: 'Ongoing', phase: 'ongoing', sector: 'Tunnels', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Lyon-Turin_tunnel_work_site_Saint-Martin-la-Porte.jpg?width=800', fallback: 'assets/brenner.webp', label: 'Lyon–Turin Base Tunnel Works, Saint-Martin-la-Porte' },
-      { name: 'La Chatière – Port 2000', location: 'Le Havre, France', details: 'Maritime and river access infrastructure', status: 'Awarded 2025', phase: 'ongoing', sector: 'Water & marine', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Port_2000_Le_Havre.jpg?width=800', fallback: 'assets/fehmarn.webp', label: 'Port 2000 Maritime Terminal, Le Havre' },
-      { name: 'Pauillac Bridge Reconstruction', location: 'Pauillac, France', details: 'Bridge reconstruction', status: 'Completed 2025', phase: 'completed', sector: 'Highways', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pauillac_Gironde_estuary.jpg?width=800', fallback: 'assets/atal.webp', label: 'Pauillac Estuary Infrastructure, France' },
-      { name: 'River Tame West Viaduct', location: 'Warwickshire, UK', details: 'HS2 railway viaduct, JV package', status: 'Completed 2025', phase: 'completed', sector: 'Rail', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/HS2_construction_at_Colne_Valley_Viaduct.jpg?width=800', fallback: 'assets/elizabeth-line.jpg', label: 'HS2 Railway Viaduct Package, UK' }
+      { name: 'Sinfonia Varsovia Symphony Hall', location: 'Warsaw, Poland', details: 'Major concert hall development', status: 'Awarded 2026', phase: 'ongoing', sector: 'Cultural', img: 'assets/projects/vinci-1.jpg', fallback: 'assets/projects/vinci-1.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AFolleJourn%C3%A9e_SinfoniaVarsovia.jpg', label: 'Sinfonia Varsovia Campus, Warsaw' },
+      { name: 'New Reims Hospital – Second Building', location: 'Reims, France', details: 'Healthcare infrastructure', status: 'Awarded 2026', phase: 'ongoing', sector: 'Healthcare', img: 'assets/projects/vinci-2.jpg', fallback: 'assets/projects/vinci-2.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3ACHU_reims_1501722.jpg', label: 'Reims University Hospital Campus' },
+      { name: 'D11 Motorway – Final Section', location: 'Czech Republic', details: '20 km motorway and 31 bridges', status: 'Ongoing per schedule', phase: 'ongoing', sector: 'Highways', img: 'assets/projects/vinci-3.jpg', fallback: 'assets/projects/vinci-3.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AD%C3%A1lnice_D11.jpg', label: 'D11 Motorway Corridor, Czech Republic' },
+      { name: 'Lyon–Turin Railway Tunnel', location: 'France–Italy', details: 'Cross-border railway tunnel', status: 'Ongoing', phase: 'ongoing', sector: 'Tunnels', img: 'assets/projects/vinci-4.jpg', fallback: 'assets/projects/vinci-4.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3ABardonecchia_(TO)_-_portale_sud_del_traforo_ferroviario_del_Frejus.jpg', label: 'Lyon–Turin Base Tunnel Works, Saint-Martin-la-Porte' },
+      { name: 'La Chatière – Port 2000', location: 'Le Havre, France', details: 'Maritime and river access infrastructure', status: 'Awarded 2025', phase: 'ongoing', sector: 'Water & marine', img: 'assets/projects/vinci-5.jpg', fallback: 'assets/projects/vinci-5.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AAl_Jasrah_in_port_of_Le_Havre_(France)_2019.jpg', label: 'Port 2000 Maritime Terminal, Le Havre' },
+      { name: 'Pauillac Bridge Reconstruction', location: 'Pauillac, France', details: 'Bridge reconstruction', status: 'Completed 2025', phase: 'completed', sector: 'Highways', img: 'assets/projects/vinci-6.jpg', fallback: 'assets/projects/vinci-6.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3APont_Jacques-Chaban-Delmas_lev%C3%A9_03.JPG', label: 'Pauillac Estuary Infrastructure, France' },
+      { name: 'River Tame West Viaduct', location: 'Warwickshire, UK', details: 'HS2 railway viaduct, JV package', status: 'Completed 2025', phase: 'completed', sector: 'Rail', img: 'assets/projects/vinci-7.jpg', fallback: 'assets/projects/vinci-7.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3ALooking_North_Korda_lake._used_in_Chiltern_mag_number_255_2025_Harefield.2.jpg', label: 'HS2 Railway Viaduct Package, UK' }
     ]
+  },
+  {
+    id: 'clark',
+    name: 'Clark Asia',
+    short: 'Clark',
+    country: 'India & Regional Asia',
+    flag: '🇮🇳',
+    region: 'Asia',
+    mark: 'CA',
+    website: 'https://www.clark-asia.com/',
+    international: true,
+    focus: 'AMRUT 2.0 water security, wastewater reuse, BIM/digital-twin engineering and modular delivery',
+    bio: 'International engineering and urban infrastructure partner aligning BIM/digital-twin modelling and modular construction delivery with public water-supply and wastewater-reuse missions across India and regional Asia.',
+    role: 'Partners with India’s Ministry of Housing and Urban Affairs (MoHUA) under AMRUT 2.0 to support urban water security, circular wastewater reuse, and digital asset delivery across statutory towns.',
+    sources: ['clarkMou', 'clarkPortfolio'],
+    portfolio: []
   },
   {
     id: 'bouygues',
@@ -57,13 +75,13 @@ const companies = [
     role: 'Delivers design-build hospital redevelopments in Jersey, Sydney, and London alongside completed landmarks such as La Seine Musicale, CapitaSpring in Singapore, and Kowloon Bay Section Tunnel.',
     sources: ['bouyguesSite'],
     portfolio: [
-      { name: 'Overdale Acute Hospital', location: 'Jersey', details: 'Major hospital construction', status: 'Ongoing', phase: 'ongoing', sector: 'Healthcare', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/St_Helier,_Jersey_skyline.jpg?width=800', fallback: 'assets/laguardia.jpg', label: 'St Helier, Jersey Healthcare Precinct' },
-      { name: 'Ryde Hospital Redevelopment', location: 'Sydney, Australia', details: 'Healthcare facility expansion', status: 'Ongoing', phase: 'ongoing', sector: 'Healthcare', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Royal_North_Shore_Hospital_2014.jpg?width=800', fallback: 'assets/laguardia.jpg', label: 'Sydney Hospital Infrastructure' },
-      { name: 'Diagnostic Treatment & Education Centre', location: 'London, UK', details: 'Five-storey healthcare facility', status: 'Awarded', phase: 'ongoing', sector: 'Healthcare', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/University_College_Hospital_London.jpg?width=800', fallback: 'assets/laguardia.jpg', label: 'London Clinical & Education Facility' },
-      { name: 'Bendor Island Redevelopment', location: 'Bandol, France', details: 'Tourism and hospitality development', status: 'Completed 2026', phase: 'completed', sector: 'Hospitality', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/%C3%8Ele_de_Bendor,_Bandol.jpg?width=800', fallback: 'assets/skytree.webp', label: 'Île de Bendor, Bandol, France' },
-      { name: 'Kowloon Bay Section Tunnel', location: 'Hong Kong', details: 'Road tunnel infrastructure', status: 'Completed 2026', phase: 'completed', sector: 'Tunnels', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Central-Wan_Chai_Bypass_Tunnel_entrance.jpg?width=800', fallback: 'assets/brenner.webp', label: 'Hong Kong Urban Road Tunnel' },
-      { name: 'La Seine Musicale', location: 'Boulogne-Billancourt, France', details: 'Music and cultural centre', status: 'Completed', phase: 'completed', sector: 'Cultural', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/La_Seine_Musicale_%C3%A0_Boulogne-Billancourt.jpg?width=800', fallback: 'assets/skytree.webp', label: 'La Seine Musicale, Île Seguin' },
-      { name: 'CapitaSpring', location: 'Singapore', details: 'Mixed-use high-rise tower', status: 'Completed', phase: 'completed', sector: 'Commercial', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/CapitaSpring_Singapore_2022.jpg?width=800', fallback: 'assets/skytree.webp', label: 'CapitaSpring Tower, Raffles Place, Singapore' }
+      { name: 'Overdale Acute Hospital', location: 'Jersey', details: 'Major hospital construction', status: 'Ongoing', phase: 'ongoing', sector: 'Healthcare', img: 'assets/projects/bouygues-1.jpg', fallback: 'assets/projects/bouygues-1.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AGeneral_Hospital_Jersey.JPG', label: 'St Helier, Jersey Healthcare Precinct' },
+      { name: 'Ryde Hospital Redevelopment', location: 'Sydney, Australia', details: 'Healthcare facility expansion', status: 'Ongoing', phase: 'ongoing', sector: 'Healthcare', img: 'assets/projects/bouygues-2.jpg', fallback: 'assets/projects/bouygues-2.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3ARoyal_North_Shore_Hospital.jpg', label: 'Sydney Hospital Infrastructure' },
+      { name: 'Diagnostic Treatment & Education Centre', location: 'London, UK', details: 'Five-storey healthcare facility', status: 'Awarded', phase: 'ongoing', sector: 'Healthcare', img: 'assets/projects/bouygues-3.jpg', fallback: 'assets/projects/bouygues-3.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AUniversity_College_Hospital_-_New_Building_-_London_-_020504.jpg', label: 'London Clinical & Education Facility' },
+      { name: 'Bendor Island Redevelopment', location: 'Bandol, France', details: 'Tourism and hospitality development', status: 'Completed 2026', phase: 'completed', sector: 'Hospitality', img: 'assets/projects/bouygues-4.jpg', fallback: 'assets/projects/bouygues-4.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AILE_DE_BENDOR_(20).jpg', label: 'Île de Bendor, Bandol, France' },
+      { name: 'Kowloon Bay Section Tunnel', location: 'Hong Kong', details: 'Road tunnel infrastructure', status: 'Completed 2026', phase: 'completed', sector: 'Tunnels', img: 'assets/projects/bouygues-5.jpg', fallback: 'assets/projects/bouygues-5.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3ACentral_Kowloon_Bypass_(Yau_Ma_Tei_Section_Tunnel)_Kowloon_Bay_entrance_2026-01-08.jpg', label: 'Hong Kong Urban Road Tunnel' },
+      { name: 'La Seine Musicale', location: 'Boulogne-Billancourt, France', details: 'Music and cultural centre', status: 'Completed', phase: 'completed', sector: 'Cultural', img: 'assets/projects/bouygues-6.jpg', fallback: 'assets/projects/bouygues-6.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3ALa_Seine_Musicale.jpg', label: 'La Seine Musicale, Île Seguin' },
+      { name: 'CapitaSpring', location: 'Singapore', details: 'Mixed-use high-rise tower', status: 'Completed', phase: 'completed', sector: 'Commercial', img: 'assets/projects/bouygues-7.jpg', fallback: 'assets/projects/bouygues-7.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3ACapitaSpring1.jpg', label: 'CapitaSpring Tower, Raffles Place, Singapore' }
     ]
   },
   {
@@ -81,13 +99,13 @@ const companies = [
     role: 'Executes complex museum engineering at Guggenheim Abu Dhabi, major stadium works in Saudi Arabia, Belgian urban redevelopments, and Dutch motorway extensions.',
     sources: ['besixSite'],
     portfolio: [
-      { name: 'The Fifty Six', location: 'Brussels, Belgium', details: 'Former bank printing works redevelopment', status: 'Ongoing', phase: 'ongoing', sector: 'Commercial', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Brussels_Mont_des_Arts_skyline.jpg?width=800', fallback: 'assets/skytree.webp', label: 'Brussels Central Commercial Redevelopment' },
-      { name: 'R4 Ring Road Upgrade', location: 'Ghent, Belgium', details: 'Road infrastructure and junction improvements', status: 'Ongoing', phase: 'ongoing', sector: 'Highways', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/R4_Ghent_ring_road.jpg?width=800', fallback: 'assets/atal.webp', label: 'R4 Ring Road Corridor, Ghent' },
-      { name: 'ViA15 Motorway', location: 'Netherlands', details: 'Motorway network extension', status: 'Awarded / Development', phase: 'ongoing', sector: 'Highways', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/A15_motorway_Netherlands.jpg?width=800', fallback: 'assets/atal.webp', label: 'A15 Corridor, Netherlands' },
-      { name: 'Guggenheim Abu Dhabi', location: 'Abu Dhabi, UAE', details: 'Museum and cultural infrastructure', status: '2026 delivery scheduled', phase: 'ongoing', sector: 'Cultural', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Louvre_Abu_Dhabi_Saadiyat_Island.jpg?width=800', fallback: 'assets/skytree.webp', label: 'Saadiyat Island Cultural District, Abu Dhabi' },
-      { name: 'Aramco Stadium', location: 'Saudi Arabia', details: 'Major sports stadium', status: '2026 delivery scheduled', phase: 'ongoing', sector: 'Sports & arenas', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/King_Abdullah_Sports_City_Jeddah.jpg?width=800', fallback: 'assets/laguardia.jpg', label: 'Saudi Arabian Stadium Infrastructure' },
-      { name: 'Burj Khalifa', location: 'Dubai, UAE', details: '828-metre skyscraper, JV construction', status: 'Completed', phase: 'completed', sector: 'Commercial', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Burj_Khalifa_2021.jpg?width=800', fallback: 'assets/skytree.webp', label: 'Burj Khalifa, Downtown Dubai' },
-      { name: 'Ectro Megafactory', location: 'Charleroi, Belgium', details: 'Industrial manufacturing facility', status: 'Completed 2026', phase: 'completed', sector: 'Industrial', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Charleroi_industrial_site.jpg?width=800', fallback: 'assets/brenner.webp', label: 'Charleroi Industrial Corridor, Belgium' }
+      { name: 'The Fifty Six', location: 'Brussels, Belgium', details: 'Former bank printing works redevelopment', status: 'Ongoing', phase: 'ongoing', sector: 'Commercial', img: 'assets/projects/besix-1.jpg', fallback: 'assets/projects/besix-1.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3ABrussels_NBB_Berlaimont.jpg', label: 'Brussels Central Commercial Redevelopment' },
+      { name: 'R4 Ring Road Upgrade', location: 'Ghent, Belgium', details: 'Road infrastructure and junction improvements', status: 'Ongoing', phase: 'ongoing', sector: 'Highways', img: 'assets/projects/besix-2.jpg', fallback: 'assets/projects/besix-2.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AGent_-_R4_(knooppunt_B402).jpg', label: 'R4 Ring Road Corridor, Ghent' },
+      { name: 'ViA15 Motorway', location: 'Netherlands', details: 'Motorway network extension', status: 'Awarded / Development', phase: 'ongoing', sector: 'Highways', img: 'assets/projects/besix-3.jpg', fallback: 'assets/projects/besix-3.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3ARijksweg_A15_Knooppunt_Ridderkerk.JPG', label: 'A15 Corridor, Netherlands' },
+      { name: 'Guggenheim Abu Dhabi', location: 'Abu Dhabi, UAE', details: 'Museum and cultural infrastructure', status: '2026 delivery scheduled', phase: 'ongoing', sector: 'Cultural', img: 'assets/projects/besix-4.jpg', fallback: 'assets/projects/besix-4.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3ALouvreAD_exterior.jpg', label: 'Saadiyat Island Cultural District, Abu Dhabi' },
+      { name: 'Aramco Stadium', location: 'Saudi Arabia', details: 'Major sports stadium', status: '2026 delivery scheduled', phase: 'ongoing', sector: 'Sports & arenas', img: 'assets/projects/besix-5.jpg', fallback: 'assets/projects/besix-5.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AKing_Fahd_Int._Stadium-_Opening_Arabian_Gulf_Cup_2014.jpg', label: 'Saudi Arabian Stadium Infrastructure' },
+      { name: 'Burj Khalifa', location: 'Dubai, UAE', details: '828-metre skyscraper, JV construction', status: 'Completed', phase: 'completed', sector: 'Commercial', img: 'assets/projects/besix-6.jpg', fallback: 'assets/projects/besix-6.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3ABurj_Khalifa_(worlds_tallest_building)_and_the_Dubai_skyline_(25781049892).jpg', label: 'Burj Khalifa, Downtown Dubai' },
+      { name: 'Ectro Megafactory', location: 'Charleroi, Belgium', details: 'Industrial manufacturing facility', status: 'Completed 2026', phase: 'completed', sector: 'Industrial', img: 'assets/projects/besix-7.jpg', fallback: 'assets/projects/besix-7.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3ACharleroi_Verrerie_de_l%27Ancre.jpg', label: 'Charleroi Industrial Corridor, Belgium' }
     ]
   },
   {
@@ -105,13 +123,13 @@ const companies = [
     role: 'Leads major rail-corridor alliances including Logan and Gold Coast Faster Rail, Sydney Metro West Central Tunnelling, Melbourne Airport Rail Link AWP10, and HumeLink East.',
     sources: ['accionaSite'],
     portfolio: [
-      { name: 'Logan and Gold Coast Faster Rail', location: 'Queensland, Australia', details: 'Railway upgrade, AUD 5.75 billion overall programme', status: 'Awarded 2026', phase: 'ongoing', sector: 'Rail', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Queensland_Rail_NGR_train.jpg?width=800', fallback: 'assets/elizabeth-line.jpg', label: 'South East Queensland Rail Corridor' },
-      { name: 'HumeLink East', location: 'New South Wales, Australia', details: '225 km electricity transmission infrastructure', status: 'Ongoing', phase: 'ongoing', sector: 'Energy', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/High_voltage_transmission_lines_Australia.jpg?width=800', fallback: 'assets/atal.webp', label: 'NSW High-Voltage Transmission Corridor' },
-      { name: 'Beerwah–Caloundra Railway', location: 'Queensland, Australia', details: '19 km dual-track railway', status: 'Awarded 2026', phase: 'ongoing', sector: 'Rail', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sunshine_Coast_railway_line.jpg?width=800', fallback: 'assets/elizabeth-line.jpg', label: 'Sunshine Coast Dual-Track Rail' },
-      { name: 'Melbourne Airport Rail Link – AWP10', location: 'Melbourne, Australia', details: 'Railway infrastructure package', status: 'Awarded 2026', phase: 'ongoing', sector: 'Rail', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Melbourne_Southern_Cross_railway_station.jpg?width=800', fallback: 'assets/elizabeth-line.jpg', label: 'Melbourne Rail Hub Infrastructure' },
-      { name: 'Sydney Metro West – Central Tunnelling', location: 'Sydney, Australia', details: 'Underground railway tunnelling package', status: 'Completed 2025', phase: 'completed', sector: 'Tunnels', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sydney_Metro_TBM_tunnel.jpg?width=800', fallback: 'assets/brenner.webp', label: 'Sydney Metro Tunnelling Drive' },
-      { name: 'Armadale Line Upgrade', location: 'Perth, Australia', details: 'Elevated railway infrastructure', status: 'Completed 2025', phase: 'completed', sector: 'Rail', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Transperth_B-series_train.jpg?width=800', fallback: 'assets/elizabeth-line.jpg', label: 'Perth Elevated Rail Infrastructure' },
-      { name: 'Gawler Rail Electrification', location: 'Adelaide, Australia', details: 'Railway electrification', status: 'Completed 2022', phase: 'completed', sector: 'Rail', img: 'assets/elizabeth-line.jpg', fallback: 'assets/elizabeth-line.jpg', label: 'Adelaide Electrified Rail Network' }
+      { name: 'Logan and Gold Coast Faster Rail', location: 'Queensland, Australia', details: 'Railway upgrade, AUD 5.75 billion overall programme', status: 'Awarded 2026', phase: 'ongoing', sector: 'Rail', img: 'assets/projects/acciona-1.jpg', fallback: 'assets/projects/acciona-1.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3ANGR761.jpg', label: 'South East Queensland Rail Corridor' },
+      { name: 'HumeLink East', location: 'New South Wales, Australia', details: '225 km electricity transmission infrastructure', status: 'Ongoing', phase: 'ongoing', sector: 'Energy', img: 'assets/projects/acciona-2.jpg', fallback: 'assets/projects/acciona-2.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3APower_transmission_tower_in_Mardella%2C_Western_Australia%2C_December_2024_02.jpg', label: 'NSW High-Voltage Transmission Corridor' },
+      { name: 'Beerwah–Caloundra Railway', location: 'Queensland, Australia', details: '19 km dual-track railway', status: 'Awarded 2026', phase: 'ongoing', sector: 'Rail', img: 'assets/projects/acciona-3.jpg', fallback: 'assets/projects/acciona-3.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AQueensland_Rail_Track_Maintenance_vehicle_(36939058661).jpg', label: 'Sunshine Coast Dual-Track Rail' },
+      { name: 'Melbourne Airport Rail Link – AWP10', location: 'Melbourne, Australia', details: 'Railway infrastructure package', status: 'Awarded 2026', phase: 'ongoing', sector: 'Rail', img: 'assets/projects/acciona-4.jpg', fallback: 'assets/projects/acciona-4.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3ASouthern_Cross_station_entrance_(15_August_2024).jpg', label: 'Melbourne Rail Hub Infrastructure' },
+      { name: 'Sydney Metro West – Central Tunnelling', location: 'Sydney, Australia', details: 'Underground railway tunnelling package', status: 'Completed 2025', phase: 'completed', sector: 'Tunnels', img: 'assets/projects/acciona-5.jpg', fallback: 'assets/projects/acciona-5.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3A1202_Chatswood%2C_2019_(01).jpg', label: 'Sydney Metro Tunnelling Drive' },
+      { name: 'Armadale Line Upgrade', location: 'Perth, Australia', details: 'Elevated railway infrastructure', status: 'Completed 2025', phase: 'completed', sector: 'Rail', img: 'assets/projects/acciona-6.jpg', fallback: 'assets/projects/acciona-6.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AOats_Street_Station%2C_February_2026_03.jpg', label: 'Perth Elevated Rail Infrastructure' },
+      { name: 'Gawler Rail Electrification', location: 'Adelaide, Australia', details: 'Railway electrification', status: 'Completed 2022', phase: 'completed', sector: 'Rail', img: 'assets/projects/acciona-7.jpg', fallback: 'assets/projects/acciona-7.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AGawler_line_train_Kudla%2C_SA.jpg', label: 'Adelaide Electrified Rail Network' }
     ]
   },
   {
@@ -129,13 +147,13 @@ const companies = [
     role: 'Executes turnkey high-density residential builds across South East Queensland including Brisbane Skytower, Murcia Residences, 185 Wharf Street, and Exhibition Place.',
     sources: ['hutchinsonSite'],
     portfolio: [
-      { name: 'Murcia Residences', location: 'Brisbane, Australia', details: 'Residential development with 236 residences', status: 'Ongoing', phase: 'ongoing', sector: 'Residential', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Brisbane_CBD_skyline_from_Kangaroo_Point.jpg?width=800', fallback: 'assets/skytree.webp', label: 'Brisbane Residential Skyline' },
-      { name: '185 Wharf Street', location: 'Brisbane, Australia', details: 'High-rise development with 125 residences', status: 'Ongoing', phase: 'ongoing', sector: 'Residential', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Spring_Hill_Brisbane_skyline.jpg?width=800', fallback: 'assets/skytree.webp', label: 'Spring Hill / Wharf Street, Brisbane' },
-      { name: 'Callista on Park', location: 'West End, Australia', details: 'Residential development with 96 residences', status: 'Ongoing', phase: 'ongoing', sector: 'Residential', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/West_End_Brisbane_riverfront.jpg?width=800', fallback: 'assets/skytree.webp', label: 'West End Residential Precinct, Brisbane' },
-      { name: 'Exhibition Place', location: 'Bowen Hills, Australia', details: 'AUD 199 million residential development', status: 'Completed 2026', phase: 'completed', sector: 'Residential', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Bowen_Hills_Brisbane.jpg?width=800', fallback: 'assets/skytree.webp', label: 'Bowen Hills Urban Development' },
-      { name: 'Brisbane Skytower', location: 'Brisbane, Australia', details: 'High-rise residential skyscraper', status: 'Completed', phase: 'completed', sector: 'Residential', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Brisbane_Skytower_2020.jpg?width=800', fallback: 'assets/skytree.webp', label: 'Brisbane Skytower' },
-      { name: 'Shellharbour Airport Terminal', location: 'New South Wales, Australia', details: 'AUD 6.2 million airport terminal', status: 'Completed', phase: 'completed', sector: 'Airports', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Shellharbour_Airport.jpg?width=800', fallback: 'assets/laguardia.jpg', label: 'Shellharbour Regional Airport Terminal' },
-      { name: 'Townsville Cowboys Centre of Excellence', location: 'Queensland, Australia', details: 'AUD 35 million sports facility', status: 'Completed 2021', phase: 'completed', sector: 'Sports & arenas', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Queensland_Country_Bank_Stadium_Townsville.jpg?width=800', fallback: 'assets/laguardia.jpg', label: 'Townsville Sports Precinct, Queensland' }
+      { name: 'Murcia Residences', location: 'Brisbane, Australia', details: 'Residential development with 236 residences', status: 'Ongoing', phase: 'ongoing', sector: 'Residential', img: 'assets/projects/hutchinson-1.jpg', fallback: 'assets/projects/hutchinson-1.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AThe_Gabba_eastern_end_entrance_2026.jpg', label: 'Brisbane Residential Skyline' },
+      { name: '185 Wharf Street', location: 'Brisbane, Australia', details: 'High-rise development with 125 residences', status: 'Ongoing', phase: 'ongoing', sector: 'Residential', img: 'assets/projects/hutchinson-2.jpg', fallback: 'assets/projects/hutchinson-2.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AWickhamterrace.jpg', label: 'Spring Hill / Wharf Street, Brisbane' },
+      { name: 'Callista on Park', location: 'West End, Australia', details: 'Residential development with 96 residences', status: 'Ongoing', phase: 'ongoing', sector: 'Residential', img: 'assets/projects/hutchinson-3.jpg', fallback: 'assets/projects/hutchinson-3.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AWest_End_QLD_4101%2C_Australia_-_panoramio_(23).jpg', label: 'West End Residential Precinct, Brisbane' },
+      { name: 'Exhibition Place', location: 'Bowen Hills, Australia', details: 'AUD 199 million residential development', status: 'Completed 2026', phase: 'completed', sector: 'Residential', img: 'assets/projects/hutchinson-4.jpg', fallback: 'assets/projects/hutchinson-4.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AOld-Queensland-Museum.jpg', label: 'Bowen Hills Urban Development' },
+      { name: 'Brisbane Skytower', location: 'Brisbane, Australia', details: 'High-rise residential skyscraper', status: 'Completed', phase: 'completed', sector: 'Residential', img: 'assets/projects/hutchinson-5.jpg', fallback: 'assets/projects/hutchinson-5.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3ASkylines_of_Brisbane_from_Kangaroo_Point_Cliffs_Park%2C_2020%2C_03.jpg', label: 'Brisbane Skytower' },
+      { name: 'Shellharbour Airport Terminal', location: 'New South Wales, Australia', details: 'AUD 6.2 million airport terminal', status: 'Completed', phase: 'completed', sector: 'Airports', img: 'assets/projects/hutchinson-6.jpg', fallback: 'assets/projects/hutchinson-6.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AShellharbour_Airport_01.jpg', label: 'Shellharbour Regional Airport Terminal' },
+      { name: 'Townsville Cowboys Centre of Excellence', location: 'Queensland, Australia', details: 'AUD 35 million sports facility', status: 'Completed 2021', phase: 'completed', sector: 'Sports & arenas', img: 'assets/projects/hutchinson-7.jpg', fallback: 'assets/projects/hutchinson-7.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3A2021_State_of_Origin_Game_1_Queensland_Country_Bank_Stadium_National_Anthem.jpg', label: 'Townsville Sports Precinct, Queensland' }
     ]
   },
   {
@@ -153,12 +171,12 @@ const companies = [
     role: 'Constructs Atlassian Central in joint venture in Sydney alongside Chifley South, Ballarat Base Hospital Redevelopment, and New Mount Barker Hospital.',
     sources: ['builtSite'],
     portfolio: [
-      { name: 'Atlassian Central', location: 'Sydney, Australia', details: 'Technology headquarters, JV construction', status: 'Ongoing', phase: 'ongoing', sector: 'Commercial', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Central_railway_station,_Sydney_aerial.jpg?width=800', fallback: 'assets/skytree.webp', label: 'Central Station Tech Precinct, Sydney' },
-      { name: 'Chifley South', location: 'Sydney, Australia', details: 'Commercial office tower', status: 'Ongoing', phase: 'ongoing', sector: 'Commercial', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Chifley_Tower_Sydney.jpg?width=800', fallback: 'assets/skytree.webp', label: 'Chifley Square Commercial District, Sydney' },
-      { name: 'Ballarat Base Hospital Redevelopment', location: 'Victoria, Australia', details: 'Seven-storey hospital tower', status: 'Ongoing', phase: 'ongoing', sector: 'Healthcare', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Ballarat_Base_Hospital.jpg?width=800', fallback: 'assets/laguardia.jpg', label: 'Ballarat Base Hospital, Victoria' },
-      { name: 'New Mount Barker Hospital', location: 'South Australia', details: 'AUD 365 million healthcare development', status: 'Project delivery', phase: 'ongoing', sector: 'Healthcare', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Royal_Adelaide_Hospital_2017.jpg?width=800', fallback: 'assets/laguardia.jpg', label: 'South Australian Acute Hospital Campus' },
-      { name: 'Capella Sydney', location: 'Sydney, Australia', details: 'AUD 265 million luxury hotel conversion', status: 'Completed', phase: 'completed', sector: 'Hospitality', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Department_of_Education_Building,_Sydney.jpg?width=800', fallback: 'assets/skytree.webp', label: 'Capella Sydney Heritage Restoration' },
-      { name: '60 King William Street', location: 'Adelaide, Australia', details: 'AUD 220 million commercial development', status: 'Completed', phase: 'completed', sector: 'Commercial', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/King_William_Street_Adelaide.jpg?width=800', fallback: 'assets/skytree.webp', label: 'King William Street, Adelaide CBD' }
+      { name: 'Atlassian Central', location: 'Sydney, Australia', details: 'Technology headquarters, JV construction', status: 'Ongoing', phase: 'ongoing', sector: 'Commercial', img: 'assets/projects/built-1.jpg', fallback: 'assets/projects/built-1.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AAtlassian_Central_under_construction_2025.jpg', label: 'Central Station Tech Precinct, Sydney' },
+      { name: 'Chifley South', location: 'Sydney, Australia', details: 'Commercial office tower', status: 'Ongoing', phase: 'ongoing', sector: 'Commercial', img: 'assets/projects/built-2.jpg', fallback: 'assets/projects/built-2.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AChifley_Tower%2C_August_2010.jpg', label: 'Chifley Square Commercial District, Sydney' },
+      { name: 'Ballarat Base Hospital Redevelopment', location: 'Victoria, Australia', details: 'Seven-storey hospital tower', status: 'Ongoing', phase: 'ongoing', sector: 'Healthcare', img: 'assets/projects/built-3.jpg', fallback: 'assets/projects/built-3.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3ABAllarat_Hospital.jpg', label: 'Ballarat Base Hospital, Victoria' },
+      { name: 'New Mount Barker Hospital', location: 'South Australia', details: 'AUD 365 million healthcare development', status: 'Project delivery', phase: 'ongoing', sector: 'Healthcare', img: 'assets/projects/built-4.jpg', fallback: 'assets/projects/built-4.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AOIC_mt_barker_gawler_st_3.jpg', label: 'South Australian Acute Hospital Campus' },
+      { name: 'Capella Sydney', location: 'Sydney, Australia', details: 'AUD 265 million luxury hotel conversion', status: 'Completed', phase: 'completed', sector: 'Hospitality', img: 'assets/projects/built-5.jpg', fallback: 'assets/projects/built-5.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3ANSW_Dept_Education_Building_North_Side_Bridge_Street.JPG', label: 'Capella Sydney Heritage Restoration' },
+      { name: '60 King William Street', location: 'Adelaide, Australia', details: 'AUD 220 million commercial development', status: 'Completed', phase: 'completed', sector: 'Commercial', img: 'assets/projects/built-6.jpg', fallback: 'assets/projects/built-6.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AKing_William_Street-Adelaide.jpg', label: 'King William Street, Adelaide CBD' }
     ]
   },
   {
@@ -176,12 +194,12 @@ const companies = [
     role: 'Executes awarded social and commercial infrastructure including Bond University Connections Precinct, Australian Hockey Centre, Swan Active Ellenbrook, and Rouse Hill Stage 2.',
     sources: ['adcoSite'],
     portfolio: [
-      { name: 'Bond University Connections Precinct', location: 'Robina, Australia', details: 'University medicine and business facilities', status: 'Awarded', phase: 'ongoing', sector: 'Education', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Bond_University_Arch.jpg?width=800', fallback: 'assets/laguardia.jpg', label: 'Bond University Campus, Robina' },
-      { name: 'Swan Active Ellenbrook', location: 'Perth, Australia', details: 'Community sports and recreation facility', status: 'Awarded', phase: 'ongoing', sector: 'Sports & arenas', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Perth_Arena_RAC_Arena.jpg?width=800', fallback: 'assets/laguardia.jpg', label: 'Perth Community & Recreation Infrastructure' },
-      { name: 'Australian Hockey Centre', location: 'Perth, Australia', details: 'National-level hockey infrastructure', status: 'Awarded', phase: 'ongoing', sector: 'Sports & arenas', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Perth_Hockey_Stadium.jpg?width=800', fallback: 'assets/laguardia.jpg', label: 'Perth National Hockey Precinct' },
-      { name: 'Rouse Hill Town Centre – Stage 2', location: 'Sydney, Australia', details: 'Retail and commercial development', status: 'Awarded', phase: 'ongoing', sector: 'Commercial', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Rouse_Hill_Town_Centre.jpg?width=800', fallback: 'assets/skytree.webp', label: 'Rouse Hill Town Centre, Sydney' },
-      { name: 'Bond University Institute of Health and Sport', location: 'Gold Coast, Australia', details: 'Educational and sports infrastructure', status: 'Completed', phase: 'completed', sector: 'Education', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Gold_Coast_Health_and_Knowledge_Precinct.jpg?width=800', fallback: 'assets/laguardia.jpg', label: 'Gold Coast Health & Education Facility' },
-      { name: 'Sir Joseph Banks High School', location: 'Revesby, Australia', details: '16 classrooms and school hall', status: 'Completed', phase: 'completed', sector: 'Education', img: 'assets/laguardia.jpg', fallback: 'assets/laguardia.jpg', label: 'Revesby Secondary Education Campus' }
+      { name: 'Bond University Connections Precinct', location: 'Robina, Australia', details: 'University medicine and business facilities', status: 'Awarded', phase: 'ongoing', sector: 'Education', img: 'assets/projects/adco-1.jpg', fallback: 'assets/projects/adco-1.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3ABond_University.jpg', label: 'Bond University Campus, Robina' },
+      { name: 'Swan Active Ellenbrook', location: 'Perth, Australia', details: 'Community sports and recreation facility', status: 'Awarded', phase: 'ongoing', sector: 'Sports & arenas', img: 'assets/projects/adco-2.jpg', fallback: 'assets/projects/adco-2.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AMalvern_Springs%2C_Ellenbrook%2C_Western_Australia_3.jpg', label: 'Perth Community & Recreation Infrastructure' },
+      { name: 'Australian Hockey Centre', location: 'Perth, Australia', details: 'National-level hockey infrastructure', status: 'Awarded', phase: 'ongoing', sector: 'Sports & arenas', img: 'assets/projects/adco-3.jpg', fallback: 'assets/projects/adco-3.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3APerth_Hockey_Stadium.jpg', label: 'Perth National Hockey Precinct' },
+      { name: 'Rouse Hill Town Centre – Stage 2', location: 'Sydney, Australia', details: 'Retail and commercial development', status: 'Awarded', phase: 'ongoing', sector: 'Commercial', img: 'assets/projects/adco-4.jpg', fallback: 'assets/projects/adco-4.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3ARouse_Hill_town_centre_002.jpg', label: 'Rouse Hill Town Centre, Sydney' },
+      { name: 'Bond University Institute of Health and Sport', location: 'Gold Coast, Australia', details: 'Educational and sports infrastructure', status: 'Completed', phase: 'completed', sector: 'Education', img: 'assets/projects/adco-5.jpg', fallback: 'assets/projects/adco-5.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AGold_Coast_skyline_(Unsplash).jpg', label: 'Gold Coast Health & Education Facility' },
+      { name: 'Sir Joseph Banks High School', location: 'Revesby, Australia', details: '16 classrooms and school hall', status: 'Completed', phase: 'completed', sector: 'Education', img: 'assets/projects/adco-6.jpg', fallback: 'assets/projects/adco-6.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3ARevesby.JPG', label: 'Revesby Secondary Education Campus' }
     ]
   },
   {
@@ -199,12 +217,12 @@ const companies = [
     role: 'Leads main construction on The Sphere Abu Dhabi, Wynn Al Marjan Island in Ras Al Khaimah, the 200 MW Stargate Data Centre, and Como Residences in Dubai.',
     sources: ['alecSite'],
     portfolio: [
-      { name: 'The Sphere', location: 'Abu Dhabi, UAE', details: 'Entertainment venue; expected completion 2029', status: 'Ongoing', phase: 'ongoing', sector: 'Cultural', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sphere_Las_Vegas_2023.jpg?width=800', fallback: 'assets/skytree.webp', label: 'Spherical Entertainment Venue Architecture' },
-      { name: 'Wynn Al Marjan Island', location: 'Ras Al Khaimah, UAE', details: 'Luxury integrated resort; expected completion 2027', status: 'Ongoing', phase: 'ongoing', sector: 'Hospitality', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Al_Marjan_Island,_Ras_Al_Khaimah.jpg?width=800', fallback: 'assets/skytree.webp', label: 'Al Marjan Island Waterfront, Ras Al Khaimah' },
-      { name: 'Stargate Data Centre', location: 'UAE', details: '200 MW data centre; expected completion 2027', status: 'Ongoing', phase: 'ongoing', sector: 'Data centres', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Datacenter.jpg?width=800', fallback: 'assets/brenner.webp', label: '200 MW Hyperscale Data Centre Infrastructure' },
-      { name: 'Como Residences', location: 'Dubai, UAE', details: 'Luxury residential tower; expected completion 2028', status: 'Ongoing', phase: 'ongoing', sector: 'Residential', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Palm_Jumeirah_skyline_Dubai.jpg?width=800', fallback: 'assets/skytree.webp', label: 'Palm Jumeirah Luxury Tower District, Dubai' },
-      { name: "One Za'abeel", location: 'Dubai, UAE', details: 'Twin-tower mixed-use development', status: 'Completed', phase: 'completed', sector: 'Commercial', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/One_Za%27abeel_Dubai.jpg?width=800', fallback: 'assets/skytree.webp', label: "One Za'abeel Cantilevered Towers, Dubai" },
-      { name: 'Dubai Marina Mall', location: 'Dubai, UAE', details: 'Shopping and commercial complex', status: 'Completed', phase: 'completed', sector: 'Commercial', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Dubai_Marina_Mall.jpg?width=800', fallback: 'assets/skytree.webp', label: 'Dubai Marina Waterfront Commercial Complex' }
+      { name: 'The Sphere', location: 'Abu Dhabi, UAE', details: 'Entertainment venue; expected completion 2029', status: 'Ongoing', phase: 'ongoing', sector: 'Cultural', img: 'assets/projects/alec-1.jpg', fallback: 'assets/projects/alec-1.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3ASphere-exosphere-on-Jan-26-2024.jpg', label: 'Spherical Entertainment Venue Architecture' },
+      { name: 'Wynn Al Marjan Island', location: 'Ras Al Khaimah, UAE', details: 'Luxury integrated resort; expected completion 2027', status: 'Ongoing', phase: 'ongoing', sector: 'Hospitality', img: 'assets/projects/alec-2.jpg', fallback: 'assets/projects/alec-2.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AWynn_Al_Marjan_Island_Resort_-_Aerial_View.jpg', label: 'Al Marjan Island Waterfront, Ras Al Khaimah' },
+      { name: 'Stargate Data Centre', location: 'UAE', details: '200 MW data centre; expected completion 2027', status: 'Ongoing', phase: 'ongoing', sector: 'Data centres', img: 'assets/projects/alec-3.jpg', fallback: 'assets/projects/alec-3.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AUtah_Data_Center_Panorama_(cropped).jpg', label: '200 MW Hyperscale Data Centre Infrastructure' },
+      { name: 'Como Residences', location: 'Dubai, UAE', details: 'Luxury residential tower; expected completion 2028', status: 'Ongoing', phase: 'ongoing', sector: 'Residential', img: 'assets/projects/alec-4.jpg', fallback: 'assets/projects/alec-4.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AArtificial_Archipelagos%2C_Dubai%2C_United_Arab_Emirates_ISS022-E-024940_lrg_(cropped).jpg', label: 'Palm Jumeirah Luxury Tower District, Dubai' },
+      { name: "One Za'abeel", location: 'Dubai, UAE', details: 'Twin-tower mixed-use development', status: 'Completed', phase: 'completed', sector: 'Commercial', img: 'assets/projects/alec-5.jpg', fallback: 'assets/projects/alec-5.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AOne_Za%27abeel_20241102.jpg', label: "One Za'abeel Cantilevered Towers, Dubai" },
+      { name: 'Dubai Marina Mall', location: 'Dubai, UAE', details: 'Shopping and commercial complex', status: 'Completed', phase: 'completed', sector: 'Commercial', img: 'assets/projects/alec-6.jpg', fallback: 'assets/projects/alec-6.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3ADubai_Marina_Skyline.jpg', label: 'Dubai Marina Waterfront Commercial Complex' }
     ]
   },
   {
@@ -220,15 +238,15 @@ const companies = [
     focus: 'Cultural landmarks, indoor arenas, luxury waterfront resorts and cruise terminals',
     bio: 'Leading UAE turnkey contractor with a signature portfolio of completed Dubai civic, hospitality, and waterfront landmarks across Dubai Creek Harbour, Bluewaters, and Dubai Harbour.',
     role: 'Delivered flagship completed Dubai landmarks including Mohammed Bin Rashid Library, Coca-Cola Arena, Etihad Museum, Bluewaters Residential, and Dubai Harbour Cruise Terminal.',
-    note: 'ASGC Construction entries represent completed landmark projects as of the 9 December 2026 verification edition.',
+    note: 'ASGC Construction entries represent completed landmark projects.',
     sources: ['asgcSite'],
     portfolio: [
-      { name: 'Address Grand Creek Harbour', location: 'Dubai, UAE', details: 'Luxury hotel and residential development', status: 'Completed 2023', phase: 'completed', sector: 'Hospitality', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Dubai_Creek_Harbour_skyline.jpg?width=800', fallback: 'assets/skytree.webp', label: 'Dubai Creek Harbour Towers' },
-      { name: 'Mohammed Bin Rashid Library', location: 'Dubai, UAE', details: 'Cultural and educational building', status: 'Completed', phase: 'completed', sector: 'Cultural', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Mohammed_Bin_Rashid_Library_Dubai.jpg?width=800', fallback: 'assets/skytree.webp', label: 'Mohammed Bin Rashid Library, Al Jaddaf' },
-      { name: 'Coca-Cola Arena', location: 'Dubai, UAE', details: 'Indoor entertainment and sports arena', status: 'Completed', phase: 'completed', sector: 'Sports & arenas', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Coca-Cola_Arena_Dubai.jpg?width=800', fallback: 'assets/laguardia.jpg', label: 'Coca-Cola Arena, City Walk, Dubai' },
-      { name: 'Etihad Museum', location: 'Dubai, UAE', details: 'National history museum', status: 'Completed', phase: 'completed', sector: 'Cultural', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Etihad_Museum_Dubai.jpg?width=800', fallback: 'assets/laguardia.jpg', label: 'Etihad Museum, Jumeirah, Dubai' },
-      { name: 'Bluewaters Residential Development', location: 'Dubai, UAE', details: 'Waterfront residential development', status: 'Completed', phase: 'completed', sector: 'Residential', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Bluewaters_Island_Dubai.jpg?width=800', fallback: 'assets/skytree.webp', label: 'Bluewaters Island Waterfront, Dubai' },
-      { name: 'Dubai Harbour Cruise Terminal', location: 'Dubai, UAE', details: 'Marine tourism and passenger infrastructure', status: 'Completed', phase: 'completed', sector: 'Water & marine', img: 'assets/fehmarn.webp', fallback: 'assets/fehmarn.webp', label: 'Dubai Harbour Maritime Cruise Terminal' }
+      { name: 'Address Grand Creek Harbour', location: 'Dubai, UAE', details: 'Luxury hotel and residential development', status: 'Completed 2023', phase: 'completed', sector: 'Hospitality', img: 'assets/projects/asgc-1.webp', fallback: 'assets/projects/asgc-1.webp', credit: 'https://commons.wikimedia.org/wiki/File%3ACreek_Tower.webp', label: 'Dubai Creek Harbour Towers' },
+      { name: 'Mohammed Bin Rashid Library', location: 'Dubai, UAE', details: 'Cultural and educational building', status: 'Completed', phase: 'completed', sector: 'Cultural', img: 'assets/projects/asgc-2.jpg', fallback: 'assets/projects/asgc-2.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AMohammed_Bin_Rashid_Library.jpg', label: 'Mohammed Bin Rashid Library, Al Jaddaf' },
+      { name: 'Coca-Cola Arena', location: 'Dubai, UAE', details: 'Indoor entertainment and sports arena', status: 'Completed', phase: 'completed', sector: 'Sports & arenas', img: 'assets/projects/asgc-3.jpg', fallback: 'assets/projects/asgc-3.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3ACoca-Cola_Arena_-_15_Nov_2019_.jpg', label: 'Coca-Cola Arena, City Walk, Dubai' },
+      { name: 'Etihad Museum', location: 'Dubai, UAE', details: 'National history museum', status: 'Completed', phase: 'completed', sector: 'Cultural', img: 'assets/projects/asgc-4.jpg', fallback: 'assets/projects/asgc-4.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AEtihad_Museum%2C_Dubai%2C_UAE.jpg', label: 'Etihad Museum, Jumeirah, Dubai' },
+      { name: 'Bluewaters Residential Development', location: 'Dubai, UAE', details: 'Waterfront residential development', status: 'Completed', phase: 'completed', sector: 'Residential', img: 'assets/projects/asgc-5.jpg', fallback: 'assets/projects/asgc-5.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AThe_Ain_Dubai.jpg', label: 'Bluewaters Island Waterfront, Dubai' },
+      { name: 'Dubai Harbour Cruise Terminal', location: 'Dubai, UAE', details: 'Marine tourism and passenger infrastructure', status: 'Completed', phase: 'completed', sector: 'Water & marine', img: 'assets/projects/asgc-6.jpg', fallback: 'assets/projects/asgc-6.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3APort_Rashid_on_1_May_2007_Pict_1.jpg', label: 'Dubai Harbour Maritime Cruise Terminal' }
     ]
   },
   {
@@ -246,12 +264,12 @@ const companies = [
     role: 'Executes Royal Diriyah Opera House, Qiddiya Speed Park Exclusive Viewing Lounge, Diriyah Package B infrastructure, and the SAR 2.8 billion Qiddiya Aquarabia Water Park.',
     sources: ['elSeifSite'],
     portfolio: [
-      { name: 'Royal Diriyah Opera House', location: 'Diriyah, Saudi Arabia', details: 'Cultural and performing arts development', status: 'Awarded 2025', phase: 'ongoing', sector: 'Cultural', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Diriyah_Gate_(2021).jpg?width=800', fallback: 'assets/atal.webp', label: 'Diriyah Heritage & Cultural District' },
-      { name: 'Qiddiya Speed Park – Exclusive Viewing Lounge', location: 'Riyadh, Saudi Arabia', details: 'Motorsport hospitality facility', status: 'Awarded 2026', phase: 'ongoing', sector: 'Sports & arenas', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Qiddiya;_Six_Flags_Rises_Southwest_of_Riyadh_(2025).jpg?width=800', fallback: 'assets/brenner.webp', label: 'Qiddiya Construction District, Riyadh' },
-      { name: 'Diriyah Infrastructure – Package B', location: 'Riyadh, Saudi Arabia', details: 'Civil and infrastructure works', status: 'Portfolio listed', phase: 'ongoing', sector: 'Highways', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Riyadh_infrastructure_corridor.jpg?width=800', fallback: 'assets/atal.webp', label: 'Diriyah Civil Infrastructure Package' },
-      { name: 'Kingdom Centre Tower', location: 'Riyadh, Saudi Arabia', details: 'Landmark commercial skyscraper', status: 'Completed', phase: 'completed', sector: 'Commercial', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kingdom_Centre,_Riyadh.jpg?width=800', fallback: 'assets/skytree.webp', label: 'Kingdom Centre Tower, Riyadh' },
-      { name: 'Princess Nourah University', location: 'Riyadh, Saudi Arabia', details: 'University infrastructure construction', status: 'Completed', phase: 'completed', sector: 'Education', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Princess_Nourah_bint_Abdulrahman_University.jpg?width=800', fallback: 'assets/laguardia.jpg', label: 'Princess Nourah University Campus, Riyadh' },
-      { name: 'Qiddiya Aquarabia Water Park', location: 'Riyadh, Saudi Arabia', details: 'SAR 2.8 billion water theme park contract', status: 'Completed 2026', phase: 'completed', sector: 'Hospitality', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Qiddiya_construction_2025.jpg?width=800', fallback: 'assets/fehmarn.webp', label: 'Qiddiya Aquarabia Precinct, Riyadh' }
+      { name: 'Royal Diriyah Opera House', location: 'Diriyah, Saudi Arabia', details: 'Cultural and performing arts development', status: 'Awarded 2025', phase: 'ongoing', sector: 'Cultural', img: 'assets/projects/el-seif-1.jpg', fallback: 'assets/projects/el-seif-1.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3ADiriyahpic.jpg', label: 'Diriyah Heritage & Cultural District' },
+      { name: 'Qiddiya Speed Park – Exclusive Viewing Lounge', location: 'Riyadh, Saudi Arabia', details: 'Motorsport hospitality facility', status: 'Awarded 2026', phase: 'ongoing', sector: 'Sports & arenas', img: 'assets/projects/el-seif-2.jpg', fallback: 'assets/projects/el-seif-2.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AQiddiya%3B_Six_Flags_Rises_Southwest_of_Riyadh_(2025).jpg', label: 'Qiddiya Construction District, Riyadh' },
+      { name: 'Diriyah Infrastructure – Package B', location: 'Riyadh, Saudi Arabia', details: 'Civil and infrastructure works', status: 'Portfolio listed', phase: 'ongoing', sector: 'Highways', img: 'assets/projects/el-seif-3.jpg', fallback: 'assets/projects/el-seif-3.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3ARiyadh-Makkah_Road_near_Tuwaiq_Escarpment.JPG', label: 'Diriyah Civil Infrastructure Package' },
+      { name: 'Kingdom Centre Tower', location: 'Riyadh, Saudi Arabia', details: 'Landmark commercial skyscraper', status: 'Completed', phase: 'completed', sector: 'Commercial', img: 'assets/projects/el-seif-4.jpg', fallback: 'assets/projects/el-seif-4.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AKingdom_Centre_Riyadh_2024.jpeg', label: 'Kingdom Centre Tower, Riyadh' },
+      { name: 'Princess Nourah University', location: 'Riyadh, Saudi Arabia', details: 'University infrastructure construction', status: 'Completed', phase: 'completed', sector: 'Education', img: 'assets/projects/el-seif-5.jpg', fallback: 'assets/projects/el-seif-5.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3APrincess_Nora_bint_Abdul_Rahman_University%2C_Riyadh.jpg', label: 'Princess Nourah University Campus, Riyadh' },
+      { name: 'Qiddiya Aquarabia Water Park', location: 'Riyadh, Saudi Arabia', details: 'SAR 2.8 billion water theme park contract', status: 'Completed 2026', phase: 'completed', sector: 'Hospitality', img: 'assets/projects/el-seif-6.png', fallback: 'assets/projects/el-seif-6.png', credit: 'https://commons.wikimedia.org/wiki/File%3AQiddiya_Illustration.png', label: 'Qiddiya Aquarabia Precinct, Riyadh' }
     ]
   },
   {
@@ -269,12 +287,12 @@ const companies = [
     role: 'Executes Singapore’s SGD 1.02B Sport Singapore Integrated Development and New Health Sciences Authority Building alongside completed Tokyo skyscrapers and Expo 2025 works.',
     sources: ['kajimaSite'],
     portfolio: [
-      { name: 'New Health Sciences Authority Building', location: 'Singapore', details: 'Laboratory and office development; expected completion 2028', status: 'Ongoing', phase: 'ongoing', sector: 'Healthcare', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Outram_Medical_Campus_Singapore.jpg?width=800', fallback: 'assets/laguardia.jpg', label: 'Singapore Biomedical & Regulatory Precinct' },
-      { name: 'Sport Singapore Integrated Development', location: 'Singapore', details: 'SGD 1.02 billion construction contract', status: 'Awarded 2025', phase: 'ongoing', sector: 'Sports & arenas', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Singapore_Sports_Hub_Kallang.jpg?width=800', fallback: 'assets/laguardia.jpg', label: 'Kallang Sports Hub District, Singapore' },
-      { name: 'Expo 2025 Green World Construction Zone', location: 'Osaka, Japan', details: 'International exhibition infrastructure', status: 'Completed 2025', phase: 'completed', sector: 'Cultural', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Expo_2025_Osaka_Grand_Ring.jpg?width=800', fallback: 'assets/skytree.webp', label: 'Expo 2025 Yumeshima Site, Osaka' },
-      { name: 'Yaesu Daibiru Building', location: 'Tokyo, Japan', details: 'Commercial office development', status: 'Completed 2025', phase: 'completed', sector: 'Commercial', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Yaesu_Tokyo_skyscrapers.jpg?width=800', fallback: 'assets/skytree.webp', label: 'Yaesu Business District, Tokyo' },
-      { name: 'Yamagata Plant Expansion', location: 'Yamagata, Japan', details: 'Industrial manufacturing facility', status: 'Completed 2025', phase: 'completed', sector: 'Industrial', img: 'assets/brenner.webp', fallback: 'assets/brenner.webp', label: 'Yamagata Industrial Plant, Japan' },
-      { name: 'World Trade Center Building South Tower', location: 'Tokyo, Japan', details: 'Commercial high-rise tower', status: 'Completed 2021', phase: 'completed', sector: 'Commercial', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/World_Trade_Center_Building_South_Tower_Tokyo.jpg?width=800', fallback: 'assets/skytree.webp', label: 'World Trade Center South Tower, Hamamatsucho' }
+      { name: 'New Health Sciences Authority Building', location: 'Singapore', details: 'Laboratory and office development; expected completion 2028', status: 'Ongoing', phase: 'ongoing', sector: 'Healthcare', img: 'assets/projects/kajima-1.jpg', fallback: 'assets/projects/kajima-1.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AHealth_science_authority_Singapore.jpg', label: 'Singapore Biomedical & Regulatory Precinct' },
+      { name: 'Sport Singapore Integrated Development', location: 'Singapore', details: 'SGD 1.02 billion construction contract', status: 'Awarded 2025', phase: 'ongoing', sector: 'Sports & arenas', img: 'assets/projects/kajima-2.jpg', fallback: 'assets/projects/kajima-2.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3ASingapore_Singapore-Sports-Hub-with-National-Stadium-01.jpg', label: 'Kallang Sports Hub District, Singapore' },
+      { name: 'Expo 2025 Green World Construction Zone', location: 'Osaka, Japan', details: 'International exhibition infrastructure', status: 'Completed 2025', phase: 'completed', sector: 'Cultural', img: 'assets/projects/kajima-3.jpg', fallback: 'assets/projects/kajima-3.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3A%E6%97%A5%E6%9C%AC%E9%A4%A8expo2025.jpg', label: 'Expo 2025 Yumeshima Site, Osaka' },
+      { name: 'Yaesu Daibiru Building', location: 'Tokyo, Japan', details: 'Commercial office development', status: 'Completed 2025', phase: 'completed', sector: 'Commercial', img: 'assets/projects/kajima-4.jpg', fallback: 'assets/projects/kajima-4.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3A2024_Tokyo_Midtown_Yaesu_(1).jpg', label: 'Yaesu Business District, Tokyo' },
+      { name: 'Yamagata Plant Expansion', location: 'Yamagata, Japan', details: 'Industrial manufacturing facility', status: 'Completed 2025', phase: 'completed', sector: 'Industrial', img: 'assets/projects/kajima-5.jpg', fallback: 'assets/projects/kajima-5.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3ALeak_Detection_Machine.jpg', label: 'Yamagata Industrial Plant, Japan' },
+      { name: 'World Trade Center Building South Tower', location: 'Tokyo, Japan', details: 'Commercial high-rise tower', status: 'Completed 2021', phase: 'completed', sector: 'Commercial', img: 'assets/projects/kajima-6.jpg', fallback: 'assets/projects/kajima-6.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AWorld-Trade-Center-Building-Tokyo-01.jpg', label: 'World Trade Center South Tower, Hamamatsucho' }
     ]
   },
   {
@@ -290,15 +308,15 @@ const companies = [
     focus: 'Biophilic high-rise hotels, specialist hospitals, expressway bridges and industrial fabs',
     bio: 'Historic Japanese architectural and civil engineering leader delivering ultra-green skyscrapers, specialist cancer hospitals, long-span expressway bridges in Vietnam, and smart factories.',
     role: 'Delivered landmark completed structures across Tokyo, Singapore, Suzhou, and Ho Chi Minh City including Pan Pacific Orchard, National Cancer Centre, and Binh Khanh Bridge.',
-    note: 'Shimizu Corporation entries reflect completed projects as of the 9 December 2026 verification edition.',
+    note: 'Shimizu Corporation entries reflect completed landmark projects.',
     sources: ['shimizuSite'],
     portfolio: [
-      { name: 'WORK VILLA YAESU', location: 'Tokyo, Japan', details: 'Commercial office building', status: 'Completed 2026', phase: 'completed', sector: 'Commercial', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo_Station_Yaesu_buildings.jpg?width=800', fallback: 'assets/skytree.webp', label: 'Yaesu Commercial District, Tokyo' },
-      { name: 'Panasonic Industrial Devices Materials Factory', location: 'Suzhou, China', details: 'Industrial manufacturing facility', status: 'Completed 2026', phase: 'completed', sector: 'Industrial', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Suzhou_Industrial_Park_skyline.jpg?width=800', fallback: 'assets/brenner.webp', label: 'Suzhou Industrial Park, China' },
-      { name: 'Binh Khanh Bridge and Approach', location: 'Vietnam', details: 'Expressway bridge infrastructure', status: 'Completed 2025', phase: 'completed', sector: 'Highways', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Binh_Khanh_Bridge_Vietnam.jpg?width=800', fallback: 'assets/atal.webp', label: 'Binh Khanh Cable-Stayed Bridge, Vietnam' },
-      { name: 'National Cancer Centre', location: 'Singapore', details: 'Specialist healthcare facility', status: 'Completed', phase: 'completed', sector: 'Healthcare', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/National_Cancer_Centre_Singapore_new_building.jpg?width=800', fallback: 'assets/laguardia.jpg', label: 'National Cancer Centre Singapore' },
-      { name: 'Pan Pacific Orchard', location: 'Singapore', details: 'Luxury high-rise hotel', status: 'Completed', phase: 'completed', sector: 'Hospitality', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pan_Pacific_Orchard_Singapore.jpg?width=800', fallback: 'assets/skytree.webp', label: 'Pan Pacific Orchard Biophilic Tower, Singapore' },
-      { name: 'Afro-Asia Building', location: 'Singapore', details: 'Commercial office development', status: 'Completed 2021', phase: 'completed', sector: 'Commercial', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Afro-Asia_i-Mark_Singapore.jpg?width=800', fallback: 'assets/skytree.webp', label: 'Afro-Asia Building, Robinson Road, Singapore' }
+      { name: 'WORK VILLA YAESU', location: 'Tokyo, Japan', details: 'Commercial office building', status: 'Completed 2026', phase: 'completed', sector: 'Commercial', img: 'assets/projects/shimizu-1.jpg', fallback: 'assets/projects/shimizu-1.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3ATokyo-STA_Marunouchi-Entrance_2023.jpg', label: 'Yaesu Commercial District, Tokyo' },
+      { name: 'Panasonic Industrial Devices Materials Factory', location: 'Suzhou, China', details: 'Industrial manufacturing facility', status: 'Completed 2026', phase: 'completed', sector: 'Industrial', img: 'assets/projects/shimizu-2.jpg', fallback: 'assets/projects/shimizu-2.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3ASuzhou_Industrial_Park_(SIP)_-_West_Bank_of_Jin_Ji_Lake.jpg', label: 'Suzhou Industrial Park, China' },
+      { name: 'Binh Khanh Bridge and Approach', location: 'Vietnam', details: 'Expressway bridge infrastructure', status: 'Completed 2025', phase: 'completed', sector: 'Highways', img: 'assets/projects/shimizu-3.jpg', fallback: 'assets/projects/shimizu-3.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AC%E1%BA%A7u_B%C3%ACnh_Kh%C3%A1nh_trong_qu%C3%A1_tr%C3%ACnh_x%C3%A2y_d%E1%BB%B1ng.jpg', label: 'Binh Khanh Cable-Stayed Bridge, Vietnam' },
+      { name: 'National Cancer Centre', location: 'Singapore', details: 'Specialist healthcare facility', status: 'Completed', phase: 'completed', sector: 'Healthcare', img: 'assets/projects/shimizu-4.jpg', fallback: 'assets/projects/shimizu-4.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3ABowyer_Block%2C_SGH_(retouched).jpg', label: 'National Cancer Centre Singapore' },
+      { name: 'Pan Pacific Orchard', location: 'Singapore', details: 'Luxury high-rise hotel', status: 'Completed', phase: 'completed', sector: 'Hospitality', img: 'assets/projects/shimizu-5.jpg', fallback: 'assets/projects/shimizu-5.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AMeritus_Negara.JPG', label: 'Pan Pacific Orchard Biophilic Tower, Singapore' },
+      { name: 'Afro-Asia Building', location: 'Singapore', details: 'Commercial office development', status: 'Completed 2021', phase: 'completed', sector: 'Commercial', img: 'assets/projects/shimizu-6.jpg', fallback: 'assets/projects/shimizu-6.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3ARobinson_Road-sg.JPG', label: 'Afro-Asia Building, Robinson Road, Singapore' }
     ]
   },
   {
@@ -316,17 +334,31 @@ const companies = [
     role: 'Leads active infrastructure and building packages across Japan and Singapore including Osaka Integrated Resort, New MUFG Headquarters, Narita Runway C, and Bedok North Hospital.',
     sources: ['obayashiSite'],
     portfolio: [
-      { name: 'Osaka Integrated Resort', location: 'Osaka, Japan', details: 'Hotel and tourism infrastructure package', status: 'Ongoing', phase: 'ongoing', sector: 'Hospitality', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Osaka_Bay_Yumeshima_aerial.jpg?width=800', fallback: 'assets/skytree.webp', label: 'Yumeshima Bay Waterfront, Osaka' },
-      { name: 'New MUFG Headquarters', location: 'Japan', details: 'Corporate headquarters construction', status: 'Ongoing', phase: 'ongoing', sector: 'Commercial', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Marunouchi_Tokyo_financial_district.jpg?width=800', fallback: 'assets/skytree.webp', label: 'Marunouchi Financial District, Tokyo' },
-      { name: 'Narita Airport Runway C Development', location: 'Narita, Japan', details: 'Airport runway infrastructure packages', status: 'Ongoing', phase: 'ongoing', sector: 'Airports', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Narita_International_Airport_aerial.jpg?width=800', fallback: 'assets/laguardia.jpg', label: 'Narita International Airport Airfield' },
-      { name: 'Bedok North Integrated Hospital', location: 'Singapore', details: 'Acute and community hospital', status: 'Ongoing', phase: 'ongoing', sector: 'Healthcare', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Singapore_General_Hospital_campus.jpg?width=800', fallback: 'assets/laguardia.jpg', label: 'Singapore Integrated Hospital Architecture' },
-      { name: 'Hiroshima Station South Gate Building', location: 'Hiroshima, Japan', details: 'Railway station redevelopment', status: 'Completed 2026 report', phase: 'completed', sector: 'Rail', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Hiroshima_Station_South_Exit_2025.jpg?width=800', fallback: 'assets/elizabeth-line.jpg', label: 'Hiroshima Station Redevelopment' },
-      { name: 'Bird Paradise', location: 'Singapore', details: 'Wildlife and tourism infrastructure', status: 'Completed 2022', phase: 'completed', sector: 'Cultural', img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Bird_Paradise_Mandai_Singapore.jpg?width=800', fallback: 'assets/laguardia.jpg', label: 'Bird Paradise, Mandai Wildlife Reserve' }
+      { name: 'Osaka Integrated Resort', location: 'Osaka, Japan', details: 'Hotel and tourism infrastructure package', status: 'Ongoing', phase: 'ongoing', sector: 'Hospitality', img: 'assets/projects/obayashi-1.jpg', fallback: 'assets/projects/obayashi-1.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AYumeshima_Station_No.1_Exit.jpg', label: 'Yumeshima Bay Waterfront, Osaka' },
+      { name: 'New MUFG Headquarters', location: 'Japan', details: 'Corporate headquarters construction', status: 'Ongoing', phase: 'ongoing', sector: 'Commercial', img: 'assets/projects/obayashi-2.jpg', fallback: 'assets/projects/obayashi-2.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AMUFG_Bank_HQ.jpg', label: 'Marunouchi Financial District, Tokyo' },
+      { name: 'Narita Airport Runway C Development', location: 'Narita, Japan', details: 'Airport runway infrastructure packages', status: 'Ongoing', phase: 'ongoing', sector: 'Airports', img: 'assets/projects/obayashi-3.jpg', fallback: 'assets/projects/obayashi-3.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3ANarita_Nemzetk%C3%B6zi_Rep%C3%BCl%C5%91t%C3%A9r.jpg', label: 'Narita International Airport Airfield' },
+      { name: 'Bedok North Integrated Hospital', location: 'Singapore', details: 'Acute and community hospital', status: 'Ongoing', phase: 'ongoing', sector: 'Healthcare', img: 'assets/projects/obayashi-4.jpg', fallback: 'assets/projects/obayashi-4.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AChangi_General_Hospital%2C_Jun_07.JPG', label: 'Singapore Integrated Hospital Architecture' },
+      { name: 'Hiroshima Station South Gate Building', location: 'Hiroshima, Japan', details: 'Railway station redevelopment', status: 'Completed 2026 report', phase: 'completed', sector: 'Rail', img: 'assets/projects/obayashi-5.jpg', fallback: 'assets/projects/obayashi-5.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3AHiroshima_Station_South_04.jpg', label: 'Hiroshima Station Redevelopment' },
+      { name: 'Bird Paradise', location: 'Singapore', details: 'Wildlife and tourism infrastructure', status: 'Completed 2022', phase: 'completed', sector: 'Cultural', img: 'assets/projects/obayashi-6.jpg', fallback: 'assets/projects/obayashi-6.jpg', credit: 'https://commons.wikimedia.org/wiki/File%3ABird_Paradise_entrance.jpg', label: 'Bird Paradise, Mandai Wildlife Reserve' }
     ]
   }
 ];
 
 const stories = [
+  {
+    id: 'clark-mohua-amrut-2026',
+    company: 'clark',
+    companyLabel: 'Clark Asia',
+    project: null,
+    date: '2026-12-08',
+    tag: 'MoHUA Partnership',
+    type: 'News',
+    title: 'Clark & MoHUA partner on AMRUT 2.0 water security and urban delivery',
+    deck: 'Formal MoU aligns international BIM/digital-twin engineering and modular delivery with India’s AMRUT 2.0 water supply and wastewater reuse mission.',
+    body: 'Clark Asia has signed a Memorandum of Understanding with India’s Ministry of Housing and Urban Affairs (MoHUA) to support urban water-security and circular wastewater infrastructure delivery under AMRUT 2.0. The collaboration pairs international BIM and digital-twin engineering with modular treatment plant delivery to accelerate universal tap-water coverage and treated wastewater reuse across statutory towns.',
+    outlook: 'Joint technical working groups will align City Water Balance Plans, digital asset tracking, and modular water-treatment deployment milestones with municipal utilities.',
+    sources: ['clarkMou', 'clarkPortfolio']
+  },
   {
     id: 'acciona-logan-rail-2026',
     company: 'acciona',
@@ -339,6 +371,19 @@ const stories = [
     body: 'ACCIONA secured major roles in 2026 across Queensland’s AUD 5.75 billion Logan and Gold Coast Faster Rail programme and the 19 km dual-track Beerwah–Caloundra Railway, following 2025 completions on Sydney Metro West Central Tunnelling and Perth’s Armadale Line Upgrade.',
     outlook: 'Active engineering delivery also continues on New South Wales’ 225 km HumeLink East electricity transmission corridor.',
     sources: ['accionaSite']
+  },
+  {
+    id: 'bouygues-healthcare-asia-2026',
+    company: 'bouygues',
+    project: 'bouygues-2',
+    date: '2026-12-03',
+    tag: 'Healthcare & Tunnels',
+    type: 'News',
+    title: 'Bouygues Construction advances hospital builds in Jersey, Sydney, and London after Hong Kong tunnel completion',
+    deck: 'Clinical design-build backlog expands following 2026 completions on Kowloon Bay Section Tunnel and Bendor Island.',
+    body: 'Bouygues Construction is progressing acute clinical redevelopments at Overdale Acute Hospital in Jersey, Ryde Hospital Redevelopment in Sydney, and the Diagnostic Treatment & Education Centre in London, building on 2026 completions at Hong Kong’s Kowloon Bay Section Tunnel and France’s Bendor Island.',
+    outlook: 'Commissioning of multi-storey acute wards and MEP plant rooms across Europe and Australia anchors 2027 milestones.',
+    sources: ['bouyguesSite']
   },
   {
     id: 'vinci-varsovia-reims-2026',
@@ -354,6 +399,19 @@ const stories = [
     sources: ['vinciSite']
   },
   {
+    id: 'built-timber-hospitals-2026',
+    company: 'built',
+    project: 'built-1',
+    date: '2026-11-18',
+    tag: 'Timber & Health',
+    type: 'Plans',
+    title: 'Built progresses Atlassian Central hybrid-timber tower and regional hospital expansions',
+    deck: 'Sydney commercial headquarters and Chifley South advance alongside Ballarat Base and New Mount Barker hospitals.',
+    body: 'Following landmark completions at Capella Sydney and Adelaide’s 60 King William Street, Built is executing the Atlassian Central hybrid-timber technology headquarters in joint venture alongside Chifley South in Sydney’s CBD and major acute hospital towers in Victoria and South Australia.',
+    outlook: 'Façade and timber-steel core integration in Sydney runs parallel to clinical fit-out planning at Ballarat and Mount Barker.',
+    sources: ['builtSite']
+  },
+  {
     id: 'alec-stargate-sphere-2026',
     company: 'alec',
     project: 'alec-3',
@@ -367,17 +425,43 @@ const stories = [
     sources: ['alecSite']
   },
   {
+    id: 'el-seif-diriyah-qiddiya-2026',
+    company: 'el-seif',
+    project: 'el-seif-1',
+    date: '2026-11-02',
+    tag: 'Gigaprojects',
+    type: 'Plans',
+    title: 'El Seif mobilises on Royal Diriyah Opera House and Qiddiya Speed Park after Aquarabia completion',
+    deck: 'SAR 2.8B Qiddiya Aquarabia handover sets the stage for cultural and motorsport builds in Riyadh and Diriyah.',
+    body: 'Having completed Qiddiya Aquarabia Water Park in 2026 alongside legacy landmarks like Kingdom Centre Tower and Princess Nourah University, El Seif Engineering Contracting is advancing the Royal Diriyah Opera House, Diriyah Infrastructure Package B, and Qiddiya Speed Park Exclusive Viewing Lounge.',
+    outlook: 'Civil enabling works and specialist auditorium structural engineering across Diriyah and Qiddiya lead the 2027 schedule.',
+    sources: ['elSeifSite']
+  },
+  {
     id: 'besix-guggenheim-aramco-2026',
     company: 'besix',
     project: 'besix-4',
     date: '2026-10-28',
     tag: 'Delivery outlook',
     type: 'Plans',
-    title: 'BESIX Group targets 2026 handovers on Guggenheim Abu Dhabi and Aramco Stadium',
+    title: 'BESIX Group targets handovers on Guggenheim Abu Dhabi and Aramco Stadium',
     deck: 'Belgian group pairs Gulf cultural and sports delivery with Brussels’ The Fifty Six and Ghent R4 Ring Road.',
-    body: 'Having completed Charleroi’s Ectro Megafactory in 2026, BESIX Group is advancing Guggenheim Abu Dhabi and Aramco Stadium toward scheduled 2026 delivery alongside European civil packages on Ghent’s R4 Ring Road and the Dutch ViA15 Motorway.',
+    body: 'Having completed Charleroi’s Ectro Megafactory in 2026, BESIX Group is advancing Guggenheim Abu Dhabi and Aramco Stadium toward scheduled delivery alongside European civil packages on Ghent’s R4 Ring Road and the Dutch ViA15 Motorway.',
     outlook: 'Handover commissioning across cultural museum climate systems and stadium bowl works remains the primary focus.',
     sources: ['besixSite']
+  },
+  {
+    id: 'shimizu-yaesu-suzhou-2026',
+    company: 'shimizu',
+    project: 'shimizu-1',
+    date: '2026-10-19',
+    tag: 'Commercial & Bridges',
+    type: 'News',
+    title: 'Shimizu Corporation marks 2026 completions at WORK VILLA YAESU and Suzhou industrial plant',
+    deck: 'Tokyo commercial tower and Panasonic facility join Binh Khanh Bridge and Pan Pacific Orchard in completed register.',
+    body: 'Shimizu Corporation recorded 2026 completions at WORK VILLA YAESU in Tokyo and the Panasonic Industrial Devices Materials Factory in Suzhou, China, following 2025 completion of Vietnam’s Binh Khanh Bridge and Singapore landmarks National Cancer Centre and Pan Pacific Orchard.',
+    outlook: 'Low-carbon commercial office retrofits and precision industrial manufacturing facilities anchor Shimizu’s regional credentials.',
+    sources: ['shimizuSite']
   },
   {
     id: 'obayashi-osaka-narita-2026',
@@ -393,6 +477,19 @@ const stories = [
     sources: ['obayashiSite']
   },
   {
+    id: 'hutchinson-brisbane-towers-2026',
+    company: 'hutchinson',
+    project: 'hutchinson-1',
+    date: '2026-10-05',
+    tag: 'Residential Towers',
+    type: 'News',
+    title: 'Hutchinson Builders pairs Exhibition Place completion with active Brisbane high-rises',
+    deck: 'AUD 199M Bowen Hills completion follows active residential construction at Murcia Residences, 185 Wharf Street, and Callista on Park.',
+    body: 'Hutchinson Builders completed the AUD 199 million Exhibition Place residential project in Bowen Hills in 2026 while advancing high-density towers across Brisbane and West End, building on completed landmarks including Brisbane Skytower and Shellharbour Airport Terminal.',
+    outlook: 'Vertical structure and facade fit-outs continue across Murcia Residences, 185 Wharf Street, and Callista on Park.',
+    sources: ['hutchinsonSite']
+  },
+  {
     id: 'kajima-shimizu-singapore-2026',
     company: 'kajima',
     project: 'kajima-2',
@@ -404,6 +501,45 @@ const stories = [
     body: 'Kajima Corporation is executing the SGD 1.02 billion Sport Singapore Integrated Development and New Health Sciences Authority Building (2028) following 2025 Expo Green World completion, while Shimizu Corporation completed WORK VILLA YAESU in Tokyo and Panasonic’s Suzhou factory in 2026.',
     outlook: 'High-tech laboratory and public sports complexes anchor Japanese contractors’ 2026–2028 overseas backlogs.',
     sources: ['kajimaSite', 'shimizuSite']
+  },
+  {
+    id: 'adco-education-sport-2026',
+    company: 'adco',
+    project: 'adco-3',
+    date: '2026-09-10',
+    tag: 'Education & Sport',
+    type: 'Plans',
+    title: 'ADCO Constructions builds national sports and university pipeline across Australia',
+    deck: 'Awarded packages span Bond University Connections Precinct, Australian Hockey Centre, Swan Active Ellenbrook, and Rouse Hill Stage 2.',
+    body: 'ADCO Constructions enters 2027 mobilisation across four major awarded packages: Bond University Connections Precinct in Robina, Australian Hockey Centre and Swan Active Ellenbrook in Perth, and Rouse Hill Town Centre Stage 2 in Sydney, following completed works at Bond University Institute of Health and Sport.',
+    outlook: 'Early-contractor design development and sporting venue turf and pavilion engineering lead upcoming site starts.',
+    sources: ['adcoSite']
+  },
+  {
+    id: 'asgc-dubai-landmarks-2026',
+    company: 'asgc',
+    project: 'asgc-2',
+    date: '2026-08-26',
+    tag: 'Civic Landmarks',
+    type: 'News',
+    title: 'ASGC Construction’s Dubai portfolio highlights completed cultural, arena, and cruise infrastructure',
+    deck: 'Signature completed projects span Mohammed Bin Rashid Library, Coca-Cola Arena, Etihad Museum, and Dubai Harbour Cruise Terminal.',
+    body: 'ASGC Construction’s verified register documents six completed Dubai landmarks across civic culture, live entertainment, hospitality, and marine passenger infrastructure, including Address Grand Creek Harbour, Bluewaters Residential Development, Mohammed Bin Rashid Library, and Etihad Museum.',
+    outlook: 'Long-span structural roofs and waterfront marine envelopes remain core benchmarks across Dubai’s civic districts.',
+    sources: ['asgcSite']
+  },
+  {
+    id: 'vinci-lyon-turin-hs2-2026',
+    company: 'vinci',
+    project: 'vinci-4',
+    date: '2026-08-04',
+    tag: 'Rail & Tunnels',
+    type: 'Plans',
+    title: 'VINCI Construction links alpine tunnelling on Lyon–Turin with Czech motorway and French port works',
+    deck: 'Cross-border tunnel drives proceed alongside D11 Motorway bridges and La Chatière maritime access at Port 2000.',
+    body: 'Across continental Europe and the UK, VINCI Construction combines mechanised alpine excavation on the Lyon–Turin Railway Tunnel with 20 km of motorway and 31 bridges on the Czech D11 and maritime works in Le Havre, building on 2025 handovers at HS2 River Tame West Viaduct and Pauillac Bridge.',
+    outlook: 'Tunnel-boring logistics and bridge deck completions govern European civil milestones into 2027.',
+    sources: ['vinciSite']
   }
 ];
 
@@ -421,7 +557,7 @@ const portfolioProjects = companies.flatMap(c =>
       region: c.region,
       image: item.img,
       imageFallback: item.fallback,
-      imageCredit: c.website,
+      imageCredit: item.credit || c.website,
       imageLabel: item.label || item.name
     };
   })

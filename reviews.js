@@ -13,7 +13,8 @@ const readerReviews = (function () {
   const titles = {
     all: 'All project & workforce reviews',
     customer: 'Project & stakeholder reviews',
-    employee: 'Engineering & workforce reviews'
+    employee: 'Engineering & workforce reviews',
+    company: 'Workforce & project reviews'
   };
 
   const STAR_SVG = '<svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>';
@@ -138,10 +139,1030 @@ const readerReviews = (function () {
       body: 'Qiddiya Aquarabia Water Park’s SAR 2.8B completion brings large-scale hydraulic rides and desert shade canopies together cleanly.',
       mine: false,
       createdAt: '2026-10-29T10:00:00.000Z'
+    },
+    {
+      id: 'seed-13',
+      kind: 'employee',
+      subject: 'bouygues',
+      displayName: 'Claire Moreau · Clinical MEP Coordinator, London',
+      rating: 5,
+      body: 'Bouygues brings strong design-build discipline across acute hospital wards in London, Jersey, and Sydney with clear BIM coordination.',
+      mine: false,
+      createdAt: '2026-12-07T11:20:00.000Z'
+    },
+    {
+      id: 'seed-14',
+      kind: 'customer',
+      subject: 'bouygues-6',
+      displayName: 'Julien Mercier · Acoustic Consultant, Paris',
+      rating: 5,
+      body: 'La Seine Musicale’s timber-grid auditorium shell and Île Seguin waterfront access set a lasting standard for civic cultural construction.',
+      mine: false,
+      createdAt: '2026-12-05T15:10:00.000Z'
+    },
+    {
+      id: 'seed-15',
+      kind: 'customer',
+      subject: 'bouygues-7',
+      displayName: 'Wei Ming Tan · Commercial Asset Lead, Singapore',
+      rating: 5,
+      body: 'CapitaSpring’s vertical sky-oasis terraces and core-to-facade structural integration stand out in the Raffles Place skyline.',
+      mine: false,
+      createdAt: '2026-12-03T09:15:00.000Z'
+    },
+    {
+      id: 'seed-16',
+      kind: 'employee',
+      subject: 'besix',
+      displayName: 'Pieter Vermeulen · Marine & Civil Lead, Brussels',
+      rating: 4,
+      body: 'Challenging cross-regional schedules between Belgian highway upgrades and Gulf cultural builds, supported by deep in-house engineering.',
+      mine: false,
+      createdAt: '2026-12-02T13:45:00.000Z'
+    },
+    {
+      id: 'seed-17',
+      kind: 'customer',
+      subject: 'besix-6',
+      displayName: 'Khalid Al-Maktoum · Structural Facade Advisor, Dubai',
+      rating: 5,
+      body: 'Burj Khalifa’s bundled-tube concrete core and wind-tunnel damping continue to perform reliably after more than a decade in service.',
+      mine: false,
+      createdAt: '2026-11-30T10:30:00.000Z'
+    },
+    {
+      id: 'seed-18',
+      kind: 'customer',
+      subject: 'vinci-7',
+      displayName: 'Hannah Wright · Rail Viaduct Inspector, Warwickshire',
+      rating: 4,
+      body: 'River Tame West Viaduct’s precast segmental piers and floodplain alignment were delivered cleanly ahead of main HS2 track-bed works.',
+      mine: false,
+      createdAt: '2026-11-27T14:00:00.000Z'
+    },
+    {
+      id: 'seed-19',
+      kind: 'customer',
+      subject: 'acciona-5',
+      displayName: 'Daniela Ortiz · Underground Station QA, Sydney',
+      rating: 5,
+      body: 'Sydney Metro West Central Tunnelling drives maintained consistent advance rates and tight settlement tolerances under CBD corridors.',
+      mine: false,
+      createdAt: '2026-11-24T08:40:00.000Z'
+    },
+    {
+      id: 'seed-20',
+      kind: 'customer',
+      subject: 'acciona-2',
+      displayName: 'Lachlan Reid · Grid Easement Planner, Wagga Wagga',
+      rating: 3,
+      body: 'HumeLink East’s 225 km high-voltage scope is technically sound, though regional land-access and corridor logistics require tight coordination.',
+      mine: false,
+      createdAt: '2026-11-22T12:15:00.000Z'
+    },
+    {
+      id: 'seed-21',
+      kind: 'employee',
+      subject: 'hutchinson',
+      displayName: 'Callum Fraser · Site Foreman, Brisbane',
+      rating: 5,
+      body: 'Direct subcontractor relationships and practical site management keep South East Queensland residential towers moving steadily.',
+      mine: false,
+      createdAt: '2026-11-18T16:30:00.000Z'
+    },
+    {
+      id: 'seed-22',
+      kind: 'customer',
+      subject: 'hutchinson-5',
+      displayName: 'Megan O’Connor · High-Rise Strata Advisor, Brisbane',
+      rating: 4,
+      body: 'Brisbane Skytower’s vertical core quality and acoustic glazing hold up well across its upper residential levels.',
+      mine: false,
+      createdAt: '2026-11-15T10:05:00.000Z'
+    },
+    {
+      id: 'seed-23',
+      kind: 'employee',
+      subject: 'built',
+      displayName: 'Marcus Chen · Facade & Timber Engineer, Sydney',
+      rating: 5,
+      body: 'Working on hybrid mass-timber systems and heritage luxury conversions gives engineering teams rare hands-on technical variety.',
+      mine: false,
+      createdAt: '2026-11-14T09:20:00.000Z'
+    },
+    {
+      id: 'seed-24',
+      kind: 'customer',
+      subject: 'built-5',
+      displayName: 'Olivia Bennett · Heritage Architect, Sydney',
+      rating: 5,
+      body: 'Capella Sydney’s adaptive reuse of the Sandstone Education Building preserves original masonry craft while integrating modern MEP.',
+      mine: false,
+      createdAt: '2026-11-10T11:50:00.000Z'
+    },
+    {
+      id: 'seed-25',
+      kind: 'employee',
+      subject: 'adco',
+      displayName: 'Sarah Jenkins · Project Scheduler, Perth',
+      rating: 4,
+      body: 'Strong focus on public education and community sports precincts with predictable handovers and supportive regional teams.',
+      mine: false,
+      createdAt: '2026-11-06T14:25:00.000Z'
+    },
+    {
+      id: 'seed-26',
+      kind: 'customer',
+      subject: 'adco-1',
+      displayName: 'Prof. David Lin · Campus Facilities, Gold Coast',
+      rating: 5,
+      body: 'Bond University Connections Precinct integrates teaching labs and student circulation spaces seamlessly into the Robina campus.',
+      mine: false,
+      createdAt: '2026-11-02T08:15:00.000Z'
+    },
+    {
+      id: 'seed-27',
+      kind: 'employee',
+      subject: 'alec',
+      displayName: 'Zaid Mansoor · Senior MEP Manager, Dubai',
+      rating: 5,
+      body: 'High-pace execution across hyperscale data centres and resort megaprojects with serious investment in modular offsite fabrication.',
+      mine: false,
+      createdAt: '2026-10-27T17:10:00.000Z'
+    },
+    {
+      id: 'seed-28',
+      kind: 'customer',
+      subject: 'alec-5',
+      displayName: 'Amira Al-Suwaidi · Structural Reviewer, Dubai',
+      rating: 5,
+      body: 'One Za’abeel’s record sky-cantilevered link bridge above live motorway lanes showcases extraordinary heavy-lift precision.',
+      mine: false,
+      createdAt: '2026-10-25T13:00:00.000Z'
+    },
+    {
+      id: 'seed-29',
+      kind: 'employee',
+      subject: 'asgc',
+      displayName: 'Rami Khoury · Quality Assurance Lead, Dubai',
+      rating: 4,
+      body: 'Clear closeout procedures across civic museums, waterfront residences, and indoor arenas with strong architectural finish standards.',
+      mine: false,
+      createdAt: '2026-10-22T11:40:00.000Z'
+    },
+    {
+      id: 'seed-30',
+      kind: 'customer',
+      subject: 'asgc-3',
+      displayName: 'Layla Haddad · Arena Acoustics Specialist, Dubai',
+      rating: 5,
+      body: 'Coca-Cola Arena’s long-span roof trusses and rapid seating reconfiguration handle major concerts and sporting fixtures effortlessly.',
+      mine: false,
+      createdAt: '2026-10-18T19:00:00.000Z'
+    },
+    {
+      id: 'seed-31',
+      kind: 'employee',
+      subject: 'el-seif',
+      displayName: 'Abdullah Al-Qahtani · Civil Works Lead, Riyadh',
+      rating: 4,
+      body: 'Major scale and responsibility across Riyadh’s cultural and entertainment gigaprojects with fast mobilization requirements.',
+      mine: false,
+      createdAt: '2026-10-15T10:20:00.000Z'
+    },
+    {
+      id: 'seed-32',
+      kind: 'customer',
+      subject: 'el-seif-4',
+      displayName: 'Nasser Al-Otaibi · Commercial Tenant Rep, Riyadh',
+      rating: 5,
+      body: 'Kingdom Centre Tower remains an iconic Riyadh landmark with durable curtain-wall performance and reliable skybridge operations.',
+      mine: false,
+      createdAt: '2026-10-11T14:55:00.000Z'
+    },
+    {
+      id: 'seed-33',
+      kind: 'employee',
+      subject: 'shimizu',
+      displayName: 'Yuki Watanabe · Architectural BIM Lead, Tokyo',
+      rating: 5,
+      body: 'Strong research culture around low-carbon concrete, biophilic facades, and precision industrial facility handovers.',
+      mine: false,
+      createdAt: '2026-10-08T09:30:00.000Z'
+    },
+    {
+      id: 'seed-34',
+      kind: 'customer',
+      subject: 'shimizu-3',
+      displayName: 'Minh Nguyen · Expressway Bridge Engineer, Ho Chi Minh City',
+      rating: 4,
+      body: 'Binh Khanh Bridge’s cable-stayed main span and deep river-pier foundations provide vital freight clearance across the Soai Rap.',
+      mine: false,
+      createdAt: '2026-10-04T07:50:00.000Z'
+    },
+    {
+      id: 'seed-35',
+      kind: 'employee',
+      subject: 'obayashi',
+      displayName: 'Daichi Morita · Airfield Civil Engineer, Narita',
+      rating: 4,
+      body: 'Well-structured safety and staging protocols across live airport runway works and major urban station redevelopments.',
+      mine: false,
+      createdAt: '2026-10-01T12:00:00.000Z'
+    },
+    {
+      id: 'seed-36',
+      kind: 'customer',
+      subject: 'obayashi-5',
+      displayName: 'Ayaka Fujimoto · Transit Commuter & Urban Planner, Hiroshima',
+      rating: 5,
+      body: 'Hiroshima Station South Gate Building integrates tram boarding directly into the concourse, transforming daily rail transfers.',
+      mine: false,
+      createdAt: '2026-09-26T16:40:00.000Z'
+    },
+    {
+      id: 'seed-37',
+      kind: 'employee',
+      subject: 'vinci',
+      displayName: 'Sophie Girard · Tunnelling HSE Manager, Lyon',
+      rating: 5,
+      body: 'Zero-harm safety briefings and underground ventilation monitoring on alpine tunnel portals are consistently enforced across JV crews.',
+      mine: false,
+      createdAt: '2026-12-07T08:30:00.000Z'
+    },
+    {
+      id: 'seed-38',
+      kind: 'employee',
+      subject: 'vinci',
+      displayName: 'Tomasz Kowalski · Commercial Quantity Surveyor, Warsaw',
+      rating: 4,
+      body: 'Clear procurement controls and solid technical support from French engineering centres, though multi-country reporting takes discipline.',
+      mine: false,
+      createdAt: '2026-12-03T14:15:00.000Z'
+    },
+    {
+      id: 'seed-39',
+      kind: 'employee',
+      subject: 'vinci',
+      displayName: 'Lukáš Novák · Highway Structures Lead, Prague',
+      rating: 5,
+      body: 'Multi-bridge motorway packages on D11 benefit from well-maintained formwork fleets and proactive local engineering teams.',
+      mine: false,
+      createdAt: '2026-11-26T11:10:00.000Z'
+    },
+    {
+      id: 'seed-40',
+      kind: 'customer',
+      subject: 'vinci-1',
+      displayName: 'Katarzyna Zielińska · Cultural Acoustic Advisor, Warsaw',
+      rating: 5,
+      body: 'Sinfonia Varsovia Symphony Hall’s acoustic isolation specs and heritage campus preservation show thoughtful civic design execution.',
+      mine: false,
+      createdAt: '2026-11-29T09:45:00.000Z'
+    },
+    {
+      id: 'seed-41',
+      kind: 'customer',
+      subject: 'vinci-2',
+      displayName: 'Dr. Antoine Lefèvre · Clinical Facilities Director, Reims',
+      rating: 5,
+      body: 'New Reims Hospital’s second building package integrates smoothly with live clinical corridors and modular surgical-wing layouts.',
+      mine: false,
+      createdAt: '2026-11-21T16:20:00.000Z'
+    },
+    {
+      id: 'seed-42',
+      kind: 'customer',
+      subject: 'vinci-3',
+      displayName: 'Petr Dvořák · Regional Highway Inspector, Hradec Králové',
+      rating: 4,
+      body: 'D11 Motorway’s 31-bridge final section is advancing on schedule with clean deck pours and minimal rural traffic disruption.',
+      mine: false,
+      createdAt: '2026-11-17T10:00:00.000Z'
+    },
+    {
+      id: 'seed-43',
+      kind: 'customer',
+      subject: 'vinci-5',
+      displayName: 'Hélène Marchand · Port Logistics Planner, Le Havre',
+      rating: 4,
+      body: 'La Chatière marine access works at Port 2000 balance tidal window constraints carefully with container-terminal barge capacity.',
+      mine: false,
+      createdAt: '2026-11-11T13:30:00.000Z'
+    },
+    {
+      id: 'seed-44',
+      kind: 'employee',
+      subject: 'bouygues',
+      displayName: 'Samuel Chan · Tunnel Structural Engineer, Hong Kong',
+      rating: 5,
+      body: 'Complex urban tunnelling interfaces and hospital builds receive dedicated R&D backing and practical site leadership.',
+      mine: false,
+      createdAt: '2026-11-19T10:40:00.000Z'
+    },
+    {
+      id: 'seed-45',
+      kind: 'customer',
+      subject: 'bouygues-2',
+      displayName: 'Dr. Rebecca Hughes · Hospital Operations, Sydney',
+      rating: 4,
+      body: 'Ryde Hospital Redevelopment maintains safe clinical separation between active emergency wards and new multi-storey construction zones.',
+      mine: false,
+      createdAt: '2026-11-13T15:00:00.000Z'
+    },
+    {
+      id: 'seed-46',
+      kind: 'employee',
+      subject: 'besix',
+      displayName: 'Sander De Vries · Civil Project Controls, Rotterdam',
+      rating: 4,
+      body: 'Strong multidisciplinary collaboration across Dutch motorway junctions, Belgian urban redevelopments, and Middle East stadiums.',
+      mine: false,
+      createdAt: '2026-11-09T12:15:00.000Z'
+    },
+    {
+      id: 'seed-47',
+      kind: 'customer',
+      subject: 'besix-2',
+      displayName: 'Annelies Peeters · Urban Mobility Planner, Ghent',
+      rating: 4,
+      body: 'R4 Ring Road junction upgrades noticeably improve freight separation and cycling-bridge safety around Ghent’s port corridor.',
+      mine: false,
+      createdAt: '2026-11-05T08:50:00.000Z'
+    },
+    {
+      id: 'seed-48',
+      kind: 'employee',
+      subject: 'acciona',
+      displayName: 'Mateo Álvarez · Rail Electrification Engineer, Brisbane',
+      rating: 5,
+      body: 'High technical standards across Australian rail alliances and grid-scale transmission with good internal mobility across regions.',
+      mine: false,
+      createdAt: '2026-11-07T09:10:00.000Z'
+    },
+    {
+      id: 'seed-49',
+      kind: 'customer',
+      subject: 'acciona-6',
+      displayName: 'Gavin Mitchell · Transit Commuter & Auditor, Perth',
+      rating: 5,
+      body: 'Armadale Line Upgrade’s elevated viaduct stations eliminate key level crossings and markedly smooth peak-hour train flow.',
+      mine: false,
+      createdAt: '2026-11-01T17:25:00.000Z'
+    },
+    {
+      id: 'seed-50',
+      kind: 'employee',
+      subject: 'hutchinson',
+      displayName: 'Brianna Walsh · Contract Administrator, Brisbane',
+      rating: 5,
+      body: 'Fast decision-making and long-standing local trade partnerships keep high-density residential schedules reliable.',
+      mine: false,
+      createdAt: '2026-10-30T11:30:00.000Z'
+    },
+    {
+      id: 'seed-51',
+      kind: 'customer',
+      subject: 'hutchinson-7',
+      displayName: 'Craig Thompson · Sports Facility Manager, Townsville',
+      rating: 5,
+      body: 'Townsville Cowboys Centre of Excellence delivers durable cyclone-rated training halls and community sports amenities.',
+      mine: false,
+      createdAt: '2026-10-26T14:10:00.000Z'
+    },
+    {
+      id: 'seed-52',
+      kind: 'employee',
+      subject: 'built',
+      displayName: 'Chloe Martin · Clinical Fit-Out Coordinator, Melbourne',
+      rating: 4,
+      body: 'High expectations on architectural finish and sustainability metrics, backed by strong Tier-1 project systems.',
+      mine: false,
+      createdAt: '2026-10-24T13:05:00.000Z'
+    },
+    {
+      id: 'seed-53',
+      kind: 'customer',
+      subject: 'built-3',
+      displayName: 'Dr. Simon Wallace · Regional Health Board, Ballarat',
+      rating: 5,
+      body: 'Ballarat Base Hospital’s seven-storey acute tower construction keeps adjacent clinical services running smoothly.',
+      mine: false,
+      createdAt: '2026-10-20T09:45:00.000Z'
+    },
+    {
+      id: 'seed-54',
+      kind: 'employee',
+      subject: 'adco',
+      displayName: 'Luke Henderson · Site Supervisor, Gold Coast',
+      rating: 5,
+      body: 'Consistent pipeline of university and aquatic facilities with practical site leadership and solid safety culture.',
+      mine: false,
+      createdAt: '2026-10-17T15:30:00.000Z'
+    },
+    {
+      id: 'seed-55',
+      kind: 'customer',
+      subject: 'adco-3',
+      displayName: 'Kylie Taylor · High-Performance Sport Planner, Perth',
+      rating: 4,
+      body: 'Australian Hockey Centre upgrade plans align national competition pitch standards with durable spectator facilities.',
+      mine: false,
+      createdAt: '2026-10-14T11:00:00.000Z'
+    },
+    {
+      id: 'seed-56',
+      kind: 'employee',
+      subject: 'alec',
+      displayName: 'Farah Al-Mansoor · Digital Delivery Lead, Abu Dhabi',
+      rating: 5,
+      body: 'Leading-edge BIM and modular MEP prefabrication across data centres and flagship hospitality builds.',
+      mine: false,
+      createdAt: '2026-10-10T10:20:00.000Z'
+    },
+    {
+      id: 'seed-57',
+      kind: 'customer',
+      subject: 'alec-2',
+      displayName: 'Karim Nassar · Marine & Resort QA, Ras Al Khaimah',
+      rating: 4,
+      body: 'Wynn Al Marjan Island’s marine podium and tower core works are progressing rapidly toward 2027 commissioning.',
+      mine: false,
+      createdAt: '2026-10-06T16:15:00.000Z'
+    },
+    {
+      id: 'seed-58',
+      kind: 'employee',
+      subject: 'asgc',
+      displayName: 'Hassan Darwish · Facade Site Engineer, Dubai',
+      rating: 4,
+      body: 'Well-coordinated closeout teams and hands-on experience across iconic Dubai museums, marinas, and arenas.',
+      mine: false,
+      createdAt: '2026-10-03T12:40:00.000Z'
+    },
+    {
+      id: 'seed-59',
+      kind: 'customer',
+      subject: 'asgc-4',
+      displayName: 'Mariam Al-Falasi · Heritage Curator, Dubai',
+      rating: 5,
+      body: 'Etihad Museum’s curved pavilion roof and climate-controlled exhibition galleries remain immaculate in waterfront conditions.',
+      mine: false,
+      createdAt: '2026-09-29T09:00:00.000Z'
+    },
+    {
+      id: 'seed-60',
+      kind: 'employee',
+      subject: 'el-seif',
+      displayName: 'Salman Al-Dosari · Structural MEP Engineer, Riyadh',
+      rating: 4,
+      body: 'Fast-paced gigaproject environment offering strong exposure to major cultural and entertainment venues.',
+      mine: false,
+      createdAt: '2026-09-24T13:50:00.000Z'
+    },
+    {
+      id: 'seed-61',
+      kind: 'customer',
+      subject: 'el-seif-1',
+      displayName: 'Reem Al-Sudairi · Performing Arts Advisor, Diriyah',
+      rating: 5,
+      body: 'Royal Diriyah Opera House’s Najdi-inspired architectural envelope and acoustic planning set an ambitious cultural benchmark.',
+      mine: false,
+      createdAt: '2026-09-21T10:15:00.000Z'
+    },
+    {
+      id: 'seed-62',
+      kind: 'employee',
+      subject: 'kajima',
+      displayName: 'Mei Ling Lim · Senior Project Manager, Singapore',
+      rating: 5,
+      body: 'Methodical engineering planning and long-term quality focus across public sports hubs and laboratory complexes.',
+      mine: false,
+      createdAt: '2026-09-18T14:20:00.000Z'
+    },
+    {
+      id: 'seed-63',
+      kind: 'customer',
+      subject: 'kajima-3',
+      displayName: 'Takashi Yamamoto · Exhibition Logistics, Osaka',
+      rating: 5,
+      body: 'Expo 2025 Green World Construction Zone delivered clean public circulation and coastal wind resilience on Yumeshima.',
+      mine: false,
+      createdAt: '2026-09-15T08:30:00.000Z'
+    },
+    {
+      id: 'seed-64',
+      kind: 'customer',
+      subject: 'shimizu-4',
+      displayName: 'Dr. Grace Koh · Oncology Facilities Lead, Singapore',
+      rating: 5,
+      body: 'National Cancer Centre’s radiation-shielded bunkers and daylight outpatient wards perform seamlessly at high patient volumes.',
+      mine: false,
+      createdAt: '2026-09-12T11:45:00.000Z'
+    },
+    {
+      id: 'seed-65',
+      kind: 'customer',
+      subject: 'obayashi-3',
+      displayName: 'Naoki Kobayashi · Airport Airside Ops, Narita',
+      rating: 4,
+      body: 'Narita Airport Runway C packages maintain tight night-window pavement tolerances alongside continuous flight operations.',
+      mine: false,
+      createdAt: '2026-09-09T15:10:00.000Z'
+    },
+    {
+      id: 'seed-66',
+      kind: 'employee',
+      subject: 'clark',
+      displayName: 'Arjun Mehta · BIM & Digital Twin Lead, New Delhi',
+      rating: 5,
+      body: 'Strong digital-twin engineering workflows and hydraulic modelling tools supporting AMRUT 2.0 municipal water-security planning.',
+      mine: false,
+      createdAt: '2026-12-08T12:10:00.000Z'
+    },
+    {
+      id: 'seed-67',
+      kind: 'employee',
+      subject: 'clark',
+      displayName: 'Priya Nair · Water Reuse Systems Engineer, Bengaluru',
+      rating: 5,
+      body: 'Collaborative cross-disciplinary teams focused on modular treatment plants, circular wastewater reuse, and practical municipal handovers.',
+      mine: false,
+      createdAt: '2026-12-04T15:30:00.000Z'
+    },
+    {
+      id: 'seed-68',
+      kind: 'employee',
+      subject: 'clark',
+      displayName: 'Rohan Deshmukh · Urban Delivery Coordinator, Pune',
+      rating: 4,
+      body: 'Clear technical governance under MoHUA partnership programmes, with rigorous stakeholder coordination across state urban utilities.',
+      mine: false,
+      createdAt: '2026-11-28T09:40:00.000Z'
+    },
+    {
+      id: 'seed-69',
+      kind: 'employee',
+      subject: 'clark',
+      displayName: 'Ananya Iyer · Municipal Water Planner, Chennai',
+      rating: 5,
+      body: 'Structured City Water Balance Plans and telemetry integration help municipal engineers track non-revenue water losses accurately.',
+      mine: false,
+      createdAt: '2026-11-23T11:15:00.000Z'
+    },
+    {
+      id: 'seed-70',
+      kind: 'employee',
+      subject: 'clark',
+      displayName: 'Vikram Kulkarni · Modular Plant Engineer, Ahmedabad',
+      rating: 5,
+      body: 'Standardised skid-mounted treatment assemblies accelerate installation timelines across mid-sized statutory towns.',
+      mine: false,
+      createdAt: '2026-11-17T14:25:00.000Z'
+    },
+    {
+      id: 'seed-71',
+      kind: 'employee',
+      subject: 'clark',
+      displayName: 'Neha Verma · Hydraulic Modelling Specialist, Jaipur',
+      rating: 4,
+      body: 'Solid digital-twin simulation standards, though multi-municipality data handoffs require patient onboarding.',
+      mine: false,
+      createdAt: '2026-11-09T10:50:00.000Z'
+    },
+    {
+      id: 'seed-72',
+      kind: 'employee',
+      subject: 'clark',
+      displayName: 'Siddharth Rao · Wastewater Reuse Lead, Hyderabad',
+      rating: 5,
+      body: 'Practical circular water reuse blueprints and clear QA/QC checklists across tertiary filtration packages.',
+      mine: false,
+      createdAt: '2026-10-31T16:05:00.000Z'
+    },
+    {
+      id: 'seed-73',
+      kind: 'employee',
+      subject: 'clark',
+      displayName: 'Kavita Sharma · Civil Asset Controls, Lucknow',
+      rating: 4,
+      body: 'Transparent programme milestones and constructive alignment between international BIM specialists and local water boards.',
+      mine: false,
+      createdAt: '2026-10-21T09:20:00.000Z'
+    },
+    {
+      id: 'seed-74',
+      kind: 'customer',
+      subject: 'bouygues-1',
+      displayName: 'Dr. Philip Le Sueur · Clinical Estate Lead, St Helier',
+      rating: 4,
+      body: 'Overdale Acute Hospital phasing protects clinical continuity while establishing modern surgical and diagnostics wings.',
+      mine: false,
+      createdAt: '2026-11-03T12:15:00.000Z'
+    },
+    {
+      id: 'seed-75',
+      kind: 'customer',
+      subject: 'bouygues-3',
+      displayName: 'Eleanor Davies · Diagnostic Facility Planner, London',
+      rating: 5,
+      body: 'Diagnostic Treatment & Education Centre layout pairs high-throughput imaging suites with bright clinical teaching floors.',
+      mine: false,
+      createdAt: '2026-10-23T15:40:00.000Z'
+    },
+    {
+      id: 'seed-76',
+      kind: 'customer',
+      subject: 'bouygues-5',
+      displayName: 'Raymond Cheung · Tunnel Ventilation Engineer, Hong Kong',
+      rating: 5,
+      body: 'Kowloon Bay Section Tunnel cut-and-cover interfaces and jet-fan fire-safety systems passed commissioning smoothly.',
+      mine: false,
+      createdAt: '2026-10-16T08:35:00.000Z'
+    },
+    {
+      id: 'seed-77',
+      kind: 'customer',
+      subject: 'besix-1',
+      displayName: 'Lucie Janssens · Heritage Office Architect, Brussels',
+      rating: 5,
+      body: 'The Fifty Six transforms the former bank printing works with low-carbon structural reuse and refined street-level facades.',
+      mine: false,
+      createdAt: '2026-10-29T11:25:00.000Z'
+    },
+    {
+      id: 'seed-78',
+      kind: 'customer',
+      subject: 'besix-5',
+      displayName: 'Faisal Al-Qahtani · Stadium Operations Advisor, Khobar',
+      rating: 4,
+      body: 'Aramco Stadium’s long-span roof steelwork and crowd-circulation concourses are advancing steadily toward handover.',
+      mine: false,
+      createdAt: '2026-10-19T14:50:00.000Z'
+    },
+    {
+      id: 'seed-79',
+      kind: 'customer',
+      subject: 'besix-7',
+      displayName: 'Marc Van Der Linden · Industrial Process Lead, Charleroi',
+      rating: 5,
+      body: 'Ectro Megafactory’s clean-bay floor slabs and heavy utility gantries were delivered to tight 2026 manufacturing tolerances.',
+      mine: false,
+      createdAt: '2026-10-12T10:15:00.000Z'
+    },
+    {
+      id: 'seed-80',
+      kind: 'customer',
+      subject: 'acciona-3',
+      displayName: 'Tegan Murray · Corridor Environmental Lead, Sunshine Coast',
+      rating: 4,
+      body: 'Beerwah–Caloundra Railway dual-track design incorporates wildlife crossings and flood-resilient embankment drainage.',
+      mine: false,
+      createdAt: '2026-10-27T07:55:00.000Z'
+    },
+    {
+      id: 'seed-81',
+      kind: 'customer',
+      subject: 'acciona-4',
+      displayName: 'Andrew Patel · Aviation Rail Planner, Melbourne',
+      rating: 5,
+      body: 'Melbourne Airport Rail Link AWP10 staging minimizes disruption across live freight and suburban rail tracks.',
+      mine: false,
+      createdAt: '2026-10-15T13:20:00.000Z'
+    },
+    {
+      id: 'seed-82',
+      kind: 'employee',
+      subject: 'hutchinson',
+      displayName: 'Dylan Fraser · Crane & Rigging Supervisor, Brisbane',
+      rating: 5,
+      body: 'Practical site planning and experienced tower-crane crews make multi-tower residential builds run like clockwork.',
+      mine: false,
+      createdAt: '2026-10-22T16:10:00.000Z'
+    },
+    {
+      id: 'seed-83',
+      kind: 'customer',
+      subject: 'hutchinson-1',
+      displayName: 'Natalie Brooks · Residential Development QA, Brisbane',
+      rating: 4,
+      body: 'Murcia Residences’ podium structure and 236-apartment acoustic partitioning show consistent build quality.',
+      mine: false,
+      createdAt: '2026-10-14T11:40:00.000Z'
+    },
+    {
+      id: 'seed-84',
+      kind: 'customer',
+      subject: 'hutchinson-4',
+      displayName: 'Samir Patel · Urban Precinct Manager, Bowen Hills',
+      rating: 5,
+      body: 'Exhibition Place’s 2026 completion delivers crisp streetscape activation and reliable MEP commissioning.',
+      mine: false,
+      createdAt: '2026-10-08T09:05:00.000Z'
+    },
+    {
+      id: 'seed-85',
+      kind: 'customer',
+      subject: 'hutchinson-6',
+      displayName: 'Karen White · Regional Aviation Ops, Shellharbour',
+      rating: 5,
+      body: 'Shellharbour Airport Terminal provides clean passenger flow and durable coastal roofing well suited to regional services.',
+      mine: false,
+      createdAt: '2026-09-28T14:30:00.000Z'
+    },
+    {
+      id: 'seed-86',
+      kind: 'customer',
+      subject: 'built-2',
+      displayName: 'James Morrison · Commercial Asset Director, Sydney',
+      rating: 5,
+      body: 'Chifley South’s structural steel jump-form methodology navigates a dense CBD footprint with minimal street impact.',
+      mine: false,
+      createdAt: '2026-10-18T10:50:00.000Z'
+    },
+    {
+      id: 'seed-87',
+      kind: 'customer',
+      subject: 'built-4',
+      displayName: 'Dr. Fiona Grant · Rural Health Infrastructure, Adelaide',
+      rating: 4,
+      body: 'New Mount Barker Hospital’s AUD 365M clinical scope balances regional emergency capacity with bushfire-resilient siting.',
+      mine: false,
+      createdAt: '2026-10-09T12:20:00.000Z'
+    },
+    {
+      id: 'seed-88',
+      kind: 'customer',
+      subject: 'built-6',
+      displayName: 'Tom Edwards · Workplace Sustainability Lead, Adelaide',
+      rating: 5,
+      body: '60 King William Street’s completed commercial floorplates and end-of-trip amenities set a high benchmark for Adelaide CBD.',
+      mine: false,
+      createdAt: '2026-09-25T15:00:00.000Z'
+    },
+    {
+      id: 'seed-89',
+      kind: 'customer',
+      subject: 'adco-2',
+      displayName: 'Ben Gallagher · Aquatic Centre Manager, Ellenbrook',
+      rating: 4,
+      body: 'Swan Active Ellenbrook’s pool hall humidity control and community court layout are well tailored for local families.',
+      mine: false,
+      createdAt: '2026-10-11T09:15:00.000Z'
+    },
+    {
+      id: 'seed-90',
+      kind: 'customer',
+      subject: 'adco-4',
+      displayName: 'Michelle Wong · Retail Centre Planner, Sydney',
+      rating: 4,
+      body: 'Rouse Hill Town Centre Stage 2 integrates open-air retail walkways smoothly with existing metro access.',
+      mine: false,
+      createdAt: '2026-10-05T13:45:00.000Z'
+    },
+    {
+      id: 'seed-91',
+      kind: 'customer',
+      subject: 'adco-5',
+      displayName: 'Dr. Alistair Kerr · Sports Science Director, Gold Coast',
+      rating: 5,
+      body: 'Bond University Institute of Health and Sport delivers precision biomechanics labs and resilient training surfaces.',
+      mine: false,
+      createdAt: '2026-09-27T11:10:00.000Z'
+    },
+    {
+      id: 'seed-92',
+      kind: 'customer',
+      subject: 'adco-6',
+      displayName: 'Helen Papadopoulos · School Facilities Coordinator, Revesby',
+      rating: 5,
+      body: 'Sir Joseph Banks High School’s 16 classrooms and multipurpose hall achieved tidy, snag-free handover before term start.',
+      mine: false,
+      createdAt: '2026-09-19T08:40:00.000Z'
+    },
+    {
+      id: 'seed-93',
+      kind: 'customer',
+      subject: 'alec-1',
+      displayName: 'Omar Al-Dhaheri · Entertainment Venue Systems, Abu Dhabi',
+      rating: 5,
+      body: 'The Sphere Abu Dhabi’s geodesic steel geometry and acoustic isolation engineering push Gulf venue construction forward.',
+      mine: false,
+      createdAt: '2026-10-07T14:25:00.000Z'
+    },
+    {
+      id: 'seed-94',
+      kind: 'customer',
+      subject: 'alec-4',
+      displayName: 'Elena Rossi · Luxury Tower Facade QA, Dubai',
+      rating: 4,
+      body: 'Como Residences’ terraced spire formwork on Palm Jumeirah requires complex wind-load bracing and marine logistics.',
+      mine: false,
+      createdAt: '2026-09-30T16:50:00.000Z'
+    },
+    {
+      id: 'seed-95',
+      kind: 'customer',
+      subject: 'alec-6',
+      displayName: 'Sami Haddad · Retail Operations Lead, Dubai',
+      rating: 5,
+      body: 'Dubai Marina Mall’s waterfront promenades and chilled-water plant upgrades maintain reliable year-round footfall.',
+      mine: false,
+      createdAt: '2026-09-22T10:30:00.000Z'
+    },
+    {
+      id: 'seed-96',
+      kind: 'customer',
+      subject: 'asgc-1',
+      displayName: 'Nour Al-Khatib · Hospitality Engineering, Dubai',
+      rating: 5,
+      body: 'Address Grand Creek Harbour’s twin-tower skybridge and waterfront podium finishes hold up admirably in coastal conditions.',
+      mine: false,
+      createdAt: '2026-09-24T12:00:00.000Z'
+    },
+    {
+      id: 'seed-97',
+      kind: 'customer',
+      subject: 'asgc-5',
+      displayName: 'Daniela Petrov · Waterfront Residential QA, Dubai',
+      rating: 4,
+      body: 'Bluewaters Residential Development pairs clean island podium landscaping with solid subterranean parking waterproofing.',
+      mine: false,
+      createdAt: '2026-09-17T15:20:00.000Z'
+    },
+    {
+      id: 'seed-98',
+      kind: 'customer',
+      subject: 'asgc-6',
+      displayName: 'Capt. Rashid Al-Blooshi · Marine Terminal Ops, Dubai',
+      rating: 5,
+      body: 'Dubai Harbour Cruise Terminal handles simultaneous mega-ship turnarounds smoothly thanks to wide passenger concourses.',
+      mine: false,
+      createdAt: '2026-09-11T09:50:00.000Z'
+    },
+    {
+      id: 'seed-99',
+      kind: 'customer',
+      subject: 'el-seif-2',
+      displayName: 'Turki Al-Harthi · Motorsport Hospitality Lead, Riyadh',
+      rating: 4,
+      body: 'Qiddiya Speed Park Exclusive Viewing Lounge balances cantilevered trackside sightlines with high-heat desert glazing.',
+      mine: false,
+      createdAt: '2026-09-23T11:35:00.000Z'
+    },
+    {
+      id: 'seed-100',
+      kind: 'customer',
+      subject: 'el-seif-3',
+      displayName: 'Majed Al-Shammari · Civil Utilities Inspector, Riyadh',
+      rating: 3,
+      body: 'Diriyah Infrastructure Package B delivers solid rock-trench utilities, though multi-contractor road interfaces demand close scheduling.',
+      mine: false,
+      createdAt: '2026-09-16T14:10:00.000Z'
+    },
+    {
+      id: 'seed-101',
+      kind: 'customer',
+      subject: 'el-seif-5',
+      displayName: 'Dr. Huda Al-Mansour · Campus Facilities, Riyadh',
+      rating: 5,
+      body: 'Princess Nourah University’s shaded courtyard architecture and automated people-mover stations remain benchmarks in campus construction.',
+      mine: false,
+      createdAt: '2026-09-08T08:25:00.000Z'
+    },
+    {
+      id: 'seed-102',
+      kind: 'customer',
+      subject: 'kajima-1',
+      displayName: 'Dr. Kelvin Ng · Laboratory Compliance Lead, Singapore',
+      rating: 5,
+      body: 'New Health Sciences Authority Building’s vibration-isolated lab floors and biosafety HVAC design meet exacting regulatory standards.',
+      mine: false,
+      createdAt: '2026-09-28T10:05:00.000Z'
+    },
+    {
+      id: 'seed-103',
+      kind: 'customer',
+      subject: 'kajima-2',
+      displayName: 'Rachel Lim · Sports Precinct Planner, Singapore',
+      rating: 5,
+      body: 'Sport Singapore Integrated Development coordinates indoor aquatic and community sports halls cleanly within Kallang.',
+      mine: false,
+      createdAt: '2026-09-14T13:30:00.000Z'
+    },
+    {
+      id: 'seed-104',
+      kind: 'customer',
+      subject: 'kajima-4',
+      displayName: 'Kenichiro Mori · Commercial Leasing QA, Tokyo',
+      rating: 5,
+      body: 'Yaesu Daibiru Building delivers seismic damping performance and zero-defect glass curtain walls beside Tokyo Station.',
+      mine: false,
+      createdAt: '2026-09-07T09:15:00.000Z'
+    },
+    {
+      id: 'seed-105',
+      kind: 'customer',
+      subject: 'kajima-5',
+      displayName: 'Hiroshi Takahashi · Plant Facilities Lead, Yamagata',
+      rating: 4,
+      body: 'Yamagata Plant Expansion’s clean-room MEP hookups and snow-load roof framing completed cleanly in 2025.',
+      mine: false,
+      createdAt: '2026-09-04T16:40:00.000Z'
+    },
+    {
+      id: 'seed-106',
+      kind: 'customer',
+      subject: 'kajima-6',
+      displayName: 'Shinji Nakamura · High-Rise Structural Auditor, Tokyo',
+      rating: 5,
+      body: 'World Trade Center Building South Tower exemplifies Kajima’s urban skyscraper seismic-control engineering.',
+      mine: false,
+      createdAt: '2026-09-01T11:20:00.000Z'
+    },
+    {
+      id: 'seed-107',
+      kind: 'employee',
+      subject: 'shimizu',
+      displayName: 'Kaito Suzuki · Green Building MEP Engineer, Singapore',
+      rating: 5,
+      body: 'Deep technical mentorship on super-low-energy buildings and precision cleanroom commissioning across Asia.',
+      mine: false,
+      createdAt: '2026-09-26T10:00:00.000Z'
+    },
+    {
+      id: 'seed-108',
+      kind: 'customer',
+      subject: 'shimizu-1',
+      displayName: 'Yumi Aoki · Workplace Operations, Tokyo',
+      rating: 5,
+      body: 'WORK VILLA YAESU’s 2026 completion delivers quiet acoustic glazing and flexible modular office bays steps from Tokyo Station.',
+      mine: false,
+      createdAt: '2026-09-20T14:55:00.000Z'
+    },
+    {
+      id: 'seed-109',
+      kind: 'customer',
+      subject: 'shimizu-2',
+      displayName: 'Chen Wei · Electronics Fab Operations, Suzhou',
+      rating: 4,
+      body: 'Panasonic Industrial Devices Materials Factory achieved cleanroom certification and chilled-water redundancy right on target.',
+      mine: false,
+      createdAt: '2026-09-13T08:10:00.000Z'
+    },
+    {
+      id: 'seed-110',
+      kind: 'customer',
+      subject: 'shimizu-6',
+      displayName: 'Desmond Tan · Sustainable Office Tenant, Singapore',
+      rating: 5,
+      body: 'Afro-Asia Building’s Green Mark Platinum facade and rooftop edible garden remain standout examples of Robinson Road redevelopment.',
+      mine: false,
+      createdAt: '2026-09-05T12:35:00.000Z'
+    },
+    {
+      id: 'seed-111',
+      kind: 'employee',
+      subject: 'obayashi',
+      displayName: 'Renjiro Kato · Structural BIM Coordinator, Osaka',
+      rating: 5,
+      body: 'Strong safety governance and cross-border engineering support across Yumeshima waterfront works and Singapore hospitals.',
+      mine: false,
+      createdAt: '2026-09-29T15:45:00.000Z'
+    },
+    {
+      id: 'seed-112',
+      kind: 'customer',
+      subject: 'obayashi-2',
+      displayName: 'Takeshi Ito · Corporate Real Estate, Tokyo',
+      rating: 5,
+      body: 'New MUFG Headquarters progresses cleanly in Marunouchi with tightly scheduled night-time steel deliveries.',
+      mine: false,
+      createdAt: '2026-09-21T13:15:00.000Z'
+    },
+    {
+      id: 'seed-113',
+      kind: 'customer',
+      subject: 'obayashi-4',
+      displayName: 'Nurul Aini · Healthcare Estate Planner, Singapore',
+      rating: 4,
+      body: 'Bedok North Integrated Hospital’s acute and community care layout balances ambulance bay access with natural courtyard light.',
+      mine: false,
+      createdAt: '2026-09-10T10:00:00.000Z'
+    },
+    {
+      id: 'seed-114',
+      kind: 'customer',
+      subject: 'obayashi-6',
+      displayName: 'Marcus Goh · Zoological Habitat Architect, Singapore',
+      rating: 5,
+      body: 'Bird Paradise’s tensioned walk-in aviary mesh spans and rainwater-harvesting wetlands showcase delicate ecological construction.',
+      mine: false,
+      createdAt: '2026-09-03T16:20:00.000Z'
     }
   ];
 
-  const storageKey = 'brickscore-reviews-static-v1';
+  const storageKey = 'brickscore-reviews-static-v5';
   let currentPage = 1;
   let selectedRating = '';
   let cachedAll = loadAll();
@@ -149,9 +1170,11 @@ const readerReviews = (function () {
   function loadAll() {
     try {
       const saved = JSON.parse(localStorage.getItem(storageKey) || '[]');
-      if (Array.isArray(saved) && saved.length) return saved;
+      if (Array.isArray(saved) && saved.length) {
+        return saved.slice().sort((a, b) => String(b.createdAt || '').localeCompare(String(a.createdAt || '')));
+      }
     } catch { /* ignore */ }
-    return seedReviews.slice();
+    return seedReviews.slice().sort((a, b) => String(b.createdAt || '').localeCompare(String(a.createdAt || '')));
   }
 
   function saveAll(items) {
@@ -226,14 +1249,13 @@ const readerReviews = (function () {
     const meta = metaByKey[item.kind]?.[item.subject] || { label: names[item.kind]?.[item.subject] || item.subject, sub: '', flag: '' };
     const targetHref = `#/${item.kind === 'employee' ? 'company' : 'project'}/${esc(item.subject)}`;
     const kindLabel = item.kind === 'employee' ? 'Workforce' : 'Project';
-    const dateStr = item.createdAt ? item.createdAt.slice(0, 10) : '2026-12-09';
     return `<article class="reader-card">
       <div class="review-topline">
         <div class="review-author-wrap">
           <span class="review-avatar" aria-hidden="true">${esc(initials(author))}</span>
           <div class="review-author-info">
             <strong>${esc(author)}</strong>
-            <small>${loc ? esc(loc) + ' · ' : ''}${esc(dateStr)}</small>
+            ${loc ? `<small>${esc(loc)}</small>` : ''}
           </div>
         </div>
         <span class="tp-verified-tag">✓ Verified</span>
@@ -254,20 +1276,20 @@ const readerReviews = (function () {
   }
 
   function strip(kind, subject = '') {
-    const desc = kind === 'employee'
-      ? 'Workforce & engineering delivery reviews for ' + esc(names.employee[subject] || 'covered contractors') + '.'
-      : (kind === 'all'
-        ? 'Verified TrustScore ratings across all 83 projects and 13 international contractors.'
-        : 'Stakeholder, commuter, and site delivery reviews for this project record.');
+    selectedRating = '';
+    const desc = kind === 'company'
+      ? 'Verified workforce and project stakeholder reviews across ' + esc(names.employee[subject] || 'this contractor') + '.'
+      : (kind === 'employee'
+        ? 'Workforce & engineering delivery reviews for ' + esc(names.employee[subject] || 'covered contractors') + '.'
+        : (kind === 'all'
+          ? 'Verified TrustScore ratings across infrastructure projects and international contractors.'
+          : 'Stakeholder, commuter, and site delivery reviews for this project record.'));
     return `<section class="reader-panel" data-kind="${kind}" data-subject="${esc(subject)}">
       <div class="reader-head">
         <div>
           <p class="eyebrow">TrustScore Reviews</p>
           <h2>${titles[kind] || titles.all}</h2>
           <p>${desc}</p>
-        </div>
-        <div class="review-action">
-          <button type="button" class="btn-primary" data-open-review="${esc(kind === 'all' ? 'customer' : kind)}:${esc(subject)}">Write a review</button>
         </div>
       </div>
       <div class="review-content" aria-live="polite"></div>
@@ -284,7 +1306,7 @@ const readerReviews = (function () {
           <div class="page-lead" style="margin-bottom:0;">
             <p class="eyebrow">TrustScore Directory</p>
             <h1>Reviews &amp; Ratings</h1>
-            <p class="lead-deck">Filter verified project and contractor workforce reviews by TrustScore tier or add a new review.</p>
+            <p class="lead-deck">Filter verified project and contractor workforce reviews by TrustScore tier.</p>
           </div>
           <div class="community-filters">
             <label class="select-label">
@@ -299,10 +1321,10 @@ const readerReviews = (function () {
               <span>Project or Company</span>
               <select id="review-subject-filter">
                 ${option('', 'All projects & contractors', !selectedVal)}
-                <optgroup label="Projects (83)">
+                <optgroup label="Projects">
                   ${Object.entries(names.customer).map(([id, name]) => option('customer:' + id, name, selectedVal === 'customer:' + id)).join('')}
                 </optgroup>
-                <optgroup label="Contractors (13)">
+                <optgroup label="Contractors">
                   ${Object.entries(names.employee).map(([id, name]) => option('employee:' + id, name, selectedVal === 'employee:' + id)).join('')}
                 </optgroup>
               </select>
@@ -320,10 +1342,17 @@ const readerReviews = (function () {
     const { kind, subject } = panel.dataset;
     const content = panel.querySelector('.review-content');
 
-    const bySubject = cachedAll.filter(r => (kind === 'all' || r.kind === kind) && (!subject || r.subject === subject));
+    let bySubject;
+    if (kind === 'company' && subject) {
+      const projectIds = new Set(portfolioProjects.filter(p => p.companyId === subject).map(p => p.id));
+      bySubject = cachedAll.filter(r =>
+        (r.kind === 'employee' && r.subject === subject) ||
+        (r.kind === 'customer' && projectIds.has(r.subject))
+      );
+    } else {
+      bySubject = cachedAll.filter(r => (kind === 'all' || r.kind === kind) && (!subject || r.subject === subject));
+    }
     const filtered = selectedRating ? bySubject.filter(r => String(r.rating) === String(selectedRating)) : bySubject;
-    const size = 6;
-    const start = (page - 1) * size;
     const avgRating = bySubject.length
       ? (bySubject.reduce((sum, r) => sum + Number(r.rating || 0), 0) / bySubject.length).toFixed(1)
       : null;
@@ -360,20 +1389,13 @@ const readerReviews = (function () {
     if (!totalCount) {
       content.innerHTML = distBox + `<div class="review-empty">
         <strong>No reviews recorded for this entry yet</strong>
-        <p style="color:var(--tp-subtext);margin-top:6px;">Be the first to share a verified project or contractor review.</p>
+        <p style="color:var(--tp-subtext);margin-top:6px;">There are currently no published reviews for this project or contractor.</p>
       </div>`;
     } else {
-      const items = filtered.slice(start, start + size);
-      const last = Math.max(1, Math.ceil(filtered.length / size));
       content.innerHTML = distBox
-        + (items.length
-          ? `<div class="reader-grid">${items.map(reviewCard).join('')}</div>`
-          : `<div class="review-empty"><strong>No ${selectedRating}-star reviews yet</strong><p style="color:var(--tp-subtext);margin-top:6px;">Click another star bar above or write a review.</p></div>`)
-        + (last > 1 ? `<div class="pagination">
-          ${page > 1 ? '<button type="button" class="chip" data-review-action="previous">← Previous</button>' : ''}
-          <span>Page ${page} of ${last}</span>
-          ${page < last ? '<button type="button" class="chip" data-review-action="next">Next →</button>' : ''}
-        </div>` : '');
+        + (filtered.length
+          ? `<div class="reader-grid">${filtered.map(reviewCard).join('')}</div>`
+          : `<div class="review-empty"><strong>No ${selectedRating}-star reviews yet</strong><p style="color:var(--tp-subtext);margin-top:6px;">Click another star bar above or clear the filter.</p></div>`);
     }
   }
 

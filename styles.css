@@ -381,9 +381,12 @@ img { display: block; max-width: 100%; }
 }
 
 /* Trustpilot Giant Pill Search */
-.tp-search-bar {
+.tp-search-wrap {
+  position: relative;
   margin: 30px auto 0;
   max-width: 680px;
+}
+.tp-search-bar {
   background: #ffffff;
   border: 1px solid #c9c9c2;
   border-radius: 999px;
@@ -393,6 +396,48 @@ img { display: block; max-width: 100%; }
   gap: 10px;
   box-shadow: var(--shadow-pill);
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.tp-search-dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  right: 0;
+  z-index: 60;
+  background: #ffffff;
+  border: 1px solid var(--tp-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  max-height: 360px;
+  overflow-y: auto;
+  text-align: left;
+  padding: 8px;
+}
+.tp-search-group-label {
+  padding: 6px 12px 4px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--tp-muted);
+}
+.tp-search-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+.tp-search-option:hover {
+  background: var(--tp-green-tint);
+}
+.tp-search-option b { color: var(--tp-ink); font-weight: 600; }
+.tp-search-option small { font-size: 12px; color: var(--tp-muted); flex: none; }
+.tp-search-empty {
+  padding: 12px;
+  font-size: 13.5px;
+  color: var(--tp-subtext);
 }
 .tp-search-bar:focus-within {
   border-color: var(--tp-green);
@@ -613,12 +658,12 @@ img { display: block; max-width: 100%; }
   border-radius: var(--radius-lg);
   padding: 40px 42px;
   display: grid;
-  grid-template-columns: 1.4fr 1fr;
+  grid-template-columns: 1fr;
   gap: 28px;
   align-items: center;
 }
 .tp-promo-banner h2 { font-size: clamp(24px, 3vw, 34px); line-height: 1.15; }
-.tp-promo-banner p { margin-top: 10px; font-size: 15.5px; color: #263f35; max-width: 540px; }
+.tp-promo-banner p { margin-top: 10px; font-size: 15.5px; color: #263f35; max-width: 680px; }
 .tp-promo-stats {
   background: #ffffff;
   border-radius: var(--radius-md);
@@ -970,7 +1015,7 @@ img { display: block; max-width: 100%; }
 
 .filterbar {
   display: grid;
-  grid-template-columns: 1.7fr repeat(4, minmax(140px, 1fr));
+  grid-template-columns: repeat(4, minmax(150px, 1fr));
   gap: 12px;
   padding: 16px;
   background: var(--tp-cream);
