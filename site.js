@@ -7,7 +7,6 @@
   const storyById = Object.fromEntries(stories.map(s => [s.id, s]));
 
   const icons = {
-    bookmark: '<path d="M6 4.5a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v16l-6-4-6 4z"/>',
     search: '<circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5"/>',
     pin: '<path d="M19.5 10c0 5.1-7.5 11-7.5 11s-7.5-5.9-7.5-11a7.5 7.5 0 0 1 15 0z"/><circle cx="12" cy="10" r="2.3"/>',
     globe: '<circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/>',
@@ -30,18 +29,6 @@
   }
   function dateTag(value) { return `<time datetime="${value}">${formatDate(value)}</time>`; }
 
-  // ---------------- Reading List State ----------------
-  const storageKey = 'brickscore-reading-list-v1';
-  function loadSaved() {
-    try {
-      const items = JSON.parse(localStorage.getItem(storageKey));
-      return Array.isArray(items)
-        ? items.filter(key => typeof key === 'string' && (key.startsWith('project/') ? projectById[key.slice(8)] : key.startsWith('story/') && storyById[key.slice(6)]))
-        : [];
-    } catch { return []; }
-  }
-
-  let saved = loadSaved();
   let homeSector = 'Spotlight Picks';
   let companyRegion = 'All regions';
   let newsType = 'All updates';
@@ -51,46 +38,6 @@
   let registerPhase = 'All statuses';
   let registerQuery = '';
   let companyPortfolioPhase = 'all';
-  let toastTimer;
-
-  function announce(message) {
-    const toast = $('#toast');
-    toast.textContent = message;
-    toast.classList.add('show');
-    clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => toast.classList.remove('show'), 2400);
-  }
-
-  function updateSavedNav() {
-    const savedNav = $('.saved-nav');
-    if (savedNav) savedNav.textContent = 'Saved';
-  }
-
-  function setSaved(key) {
-    const adding = !saved.includes(key);
-    saved = adding ? [...saved, key] : saved.filter(k => k !== key);
-    try { localStorage.setItem(storageKey, JSON.stringify(saved)); } catch { /* ignore */ }
-    if (location.hash === '#/saved') {
-      render(false);
-    } else {
-      document.querySelectorAll('[data-save]').forEach(btn => {
-        if (btn.dataset.save === key) {
-          btn.setAttribute('aria-pressed', String(adding));
-          btn.title = adding ? 'Remove from reading list' : 'Save to reading list';
-          const label = btn.querySelector('span');
-          if (label) label.textContent = adding ? 'Saved' : 'Save';
-        }
-      });
-    }
-    updateSavedNav();
-    announce(adding ? 'Saved to your reading list' : 'Removed from reading list');
-  }
-
-  function saveButton(type, id, title, withText = false) {
-    const key = type + '/' + id;
-    const active = saved.includes(key);
-    return `<button type="button" class="save-button ${withText ? 'text-save' : ''}" aria-label="Save ${esc(title)}" aria-pressed="${active}" data-save="${key}" title="${active ? 'Remove from reading list' : 'Save to reading list'}">${icon('bookmark')}${withText ? `<span>${active ? 'Saved' : 'Save'}</span>` : ''}</button>`;
-  }
 
   // ---------------- Shared UI Builders ----------------
   function portfolioStatusBadge(item) {
@@ -127,7 +74,6 @@
           <img src="${esc(item.image)}" data-fallback="${esc(item.imageFallback)}" alt="${esc(item.imageLabel || item.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src=this.dataset.fallback;">
         </a>
         ${item.sector ? `<span class="image-tag">${esc(item.sector)}</span>` : ''}
-        <div class="card-save-float">${saveButton('project', item.id, item.name)}</div>
         <a class="photo-source-badge" href="${esc(item.imageCredit)}" target="_blank" rel="noopener noreferrer">Source ↗</a>
       </div>
       <div class="card-copy">
@@ -158,7 +104,6 @@
           <img src="${esc(item.image)}" data-fallback="${esc(item.imageFallback)}" alt="${esc(item.imageLabel || item.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src=this.dataset.fallback;">
         </a>
         ${item.sector ? `<span class="image-tag">${esc(item.sector)}</span>` : ''}
-        <div class="card-save-float">${saveButton('project', item.id, item.name)}</div>
         <a class="photo-source-badge" href="${esc(item.imageCredit)}" target="_blank" rel="noopener noreferrer">Source ↗</a>
       </div>
       <div class="portfolio-body">
@@ -425,9 +370,6 @@
               <span class="tp-score-text" style="font-size:15px;"><strong>${score}</strong> · ${readerReviews.verdictLabel(score)} ${stats.count ? `(${stats.count} ${stats.count === 1 ? 'review' : 'reviews'})` : '· Verified Project'}</span>
             </div>
           </div>
-          <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
-            ${saveButton('project', item.id, item.name, true)}
-          </div>
         </div>
         <div class="byline">${regionIcon(item.location)}<span>·</span><a href="#/company/${c.id}">${c.flag ? esc(c.flag) + ' ' : ''}${esc(c.name)}</a><span>·</span>${portfolioStatusBadge(item)}</div>
         <figure class="feature-image">
@@ -528,11 +470,8 @@
           </dl>
         </aside>`;
     return breadcrumb('News & Insights', '#/news', s.tag)
-      + `<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:14px;flex-wrap:wrap;">
-          ${lead(s.tag, s.title, '')}
-          ${saveButton('story', s.id, s.title, true)}
-        </div>
-        <div class="byline">${bylineOrg}</div>
+      + lead(s.tag, s.title, '')
+      + `<div class="byline">${bylineOrg}</div>
         <div class="reading-layout">
           <article class="prose">
             <p class="intro">${esc(s.deck)}</p>
@@ -542,17 +481,6 @@
           </article>
           ${asideHtml}
         </div>`;
-  }
-
-  function readingList() {
-    const items = saved.slice().reverse();
-    const ps = items.filter(k => k.startsWith('project/')).map(k => projectById[k.slice(8)]).filter(Boolean);
-    const ss = items.filter(k => k.startsWith('story/')).map(k => storyById[k.slice(6)]).filter(Boolean);
-    return lead('Reading list', 'Saved projects & stories', 'Bookmarked engineering dossiers and project dispatches stored locally in this browser.')
-      + (items.length
-        ? ((ps.length ? `<section>${sectionHead('Saved projects')}<div class="project-grid">${ps.map(card).join('')}</div></section>` : '')
-          + (ss.length ? `<section class="related-block">${sectionHead('Saved news & insights')}<div class="news-list">${ss.map(newsCard).join('')}</div></section>` : ''))
-        : `<div class="empty-state">${icon('layers')}<h2>Your reading list is empty</h2><p>Bookmark any project record or news story to keep it handy for quick reference.</p><a class="btn-primary" href="#/projects">Explore projects</a></div>`);
   }
 
   function about() {
@@ -594,7 +522,6 @@
     else if (route === 'companies') { html = companyIndex(); tab = 'companies'; title = 'Companies'; }
     else if (route === 'news') { html = newsIndex(); tab = 'news'; title = 'News & Insights'; }
     else if (route === 'reviews') { html = readerReviews.hub(id, subject); tab = 'reviews'; title = 'Reviews'; }
-    else if (route === 'saved') { html = readingList(); tab = 'saved'; title = 'Saved'; }
     else if (route === 'about') { html = about(); tab = 'about'; title = 'About'; }
     else if (route === 'project' && projectById[id]) { html = projectPage(projectById[id]); tab = 'projects'; title = projectById[id].name; }
     else if (route === 'company' && companyById[id]) { companyPortfolioPhase = 'all'; html = companyPage(companyById[id]); tab = 'companies'; title = companyById[id].name; }
@@ -620,7 +547,6 @@
       menuBtn.setAttribute('aria-expanded', 'false');
       menuBtn.innerHTML = icon('menu');
     }
-    updateSavedNav();
     if (move) {
       window.scrollTo(0, 0);
       if (!isHome) main.focus({ preventScroll: true });
@@ -730,8 +656,6 @@
       location.hash = '#/projects';
       return;
     }
-
-    if (target.dataset.save) { setSaved(target.dataset.save); return; }
 
     const action = target.dataset.action;
     if (action === 'menu') {
