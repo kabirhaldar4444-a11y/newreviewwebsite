@@ -1159,6 +1159,456 @@ const readerReviews = (function () {
       body: 'Bird Paradise’s tensioned walk-in aviary mesh spans and rainwater-harvesting wetlands showcase delicate ecological construction.',
       mine: false,
       createdAt: '2026-09-03T16:20:00.000Z'
+    },
+    {
+      id: 'seed-115',
+      kind: 'employee',
+      subject: 'hochtief',
+      displayName: 'Stefan Weber · Senior Tunnel Engineer, Essen',
+      rating: 5,
+      body: 'Deep technical capability in complex rail tunnels, motorway concessions, and airport terminals with structured risk controls.',
+      mine: false,
+      createdAt: '2026-12-06T11:10:00.000Z'
+    },
+    {
+      id: 'seed-116',
+      kind: 'employee',
+      subject: 'hochtief',
+      displayName: 'Katharina Becker · Bridge & Civil Planner, Frankfurt',
+      rating: 5,
+      body: 'Strong digital engineering workflows across European bridge replacements and high-rise commercial cores.',
+      mine: false,
+      createdAt: '2026-11-24T14:30:00.000Z'
+    },
+    {
+      id: 'seed-117',
+      kind: 'employee',
+      subject: 'hochtief',
+      displayName: 'Markus Hoffmann · Aviation Infrastructure Lead, Munich',
+      rating: 4,
+      body: 'High safety and QA standards across multi-country infrastructure concessions, though tender documentation is rigorous.',
+      mine: false,
+      createdAt: '2026-11-08T09:15:00.000Z'
+    },
+    {
+      id: 'seed-118',
+      kind: 'employee',
+      subject: 'bam',
+      displayName: 'Jeroen van Dijk · Sustainability & BIM Lead, Utrecht',
+      rating: 5,
+      body: 'Leading-edge circular materials adoption and modular timber-concrete prefabrication across Dutch commercial and housing projects.',
+      mine: false,
+      createdAt: '2026-12-04T10:20:00.000Z'
+    },
+    {
+      id: 'seed-119',
+      kind: 'employee',
+      subject: 'bam',
+      displayName: 'Sanne de Vries · Civil Infrastructure PM, Bunnik',
+      rating: 4,
+      body: 'Collaborative site culture on lock, bridge, and rail civil upgrades with transparent safety KPIs.',
+      mine: false,
+      createdAt: '2026-11-19T16:40:00.000Z'
+    },
+    {
+      id: 'seed-120',
+      kind: 'employee',
+      subject: 'bam',
+      displayName: 'Bram Bakker · Commercial Site Manager, Amsterdam',
+      rating: 4,
+      body: 'Well-organised design-build coordination on urban mixed-use and residential blocks across the Randstad.',
+      mine: false,
+      createdAt: '2026-10-30T13:05:00.000Z'
+    },
+    {
+      id: 'seed-121',
+      kind: 'employee',
+      subject: 'porr',
+      displayName: 'Lukas Gruber · Railway Slab-Track Engineer, Vienna',
+      rating: 5,
+      body: 'PORR’s ballastless slab-track technology and alpine tunnelling logistics set high European benchmarks.',
+      mine: false,
+      createdAt: '2026-12-02T08:50:00.000Z'
+    },
+    {
+      id: 'seed-122',
+      kind: 'employee',
+      subject: 'porr',
+      displayName: 'Anna Novak · Geotechnical Coordinator, Graz',
+      rating: 5,
+      body: 'Strong in-house geotechnical engineering and practical field leadership across cross-border rail tunnels.',
+      mine: false,
+      createdAt: '2026-11-17T12:25:00.000Z'
+    },
+    {
+      id: 'seed-123',
+      kind: 'employee',
+      subject: 'porr',
+      displayName: 'Martin Huber · Structural Building Lead, Linz',
+      rating: 4,
+      body: 'Reliable execution on regional hospitals and civic builds with solid digital site-reporting tools.',
+      mine: false,
+      createdAt: '2026-10-27T15:10:00.000Z'
+    },
+    {
+      id: 'seed-124',
+      kind: 'employee',
+      subject: 'eiffage',
+      displayName: 'Antoine Lefèvre · Highway & Civil Lead, Vélizy',
+      rating: 5,
+      body: 'Strong integration between civil engineering, energy systems, and long-term motorway and rail concessions.',
+      mine: false,
+      createdAt: '2026-11-29T10:40:00.000Z'
+    },
+    {
+      id: 'seed-125',
+      kind: 'employee',
+      subject: 'eiffage',
+      displayName: 'Camille Bernard · Energy Systems PM, Lyon',
+      rating: 4,
+      body: 'Great exposure to low-carbon commercial retrofits and grid-transition substations across France.',
+      mine: false,
+      createdAt: '2026-11-14T14:00:00.000Z'
+    },
+    {
+      id: 'seed-126',
+      kind: 'employee',
+      subject: 'eiffage',
+      displayName: 'Nicolas Petit · Structural Metalwork Specialist, Paris',
+      rating: 5,
+      body: 'Deep bridge steelwork heritage and disciplined site coordination on major multi-modal transport hubs.',
+      mine: false,
+      createdAt: '2026-10-25T11:30:00.000Z'
+    },
+    {
+      id: 'seed-127',
+      kind: 'employee',
+      subject: 'lendlease',
+      displayName: 'Olivia Bennett · Commercial Tower PM, Sydney',
+      rating: 5,
+      body: 'Industry-leading safety governance and sustainability targets on flagship CBD commercial towers and health precincts.',
+      mine: false,
+      createdAt: '2026-12-05T09:10:00.000Z'
+    },
+    {
+      id: 'seed-128',
+      kind: 'employee',
+      subject: 'lendlease',
+      displayName: 'Ethan Walsh · Healthcare Delivery Lead, Melbourne',
+      rating: 4,
+      body: 'Complex acute hospital commissioning is well-structured, supported by strong digital handover teams.',
+      mine: false,
+      createdAt: '2026-11-21T13:50:00.000Z'
+    },
+    {
+      id: 'seed-129',
+      kind: 'employee',
+      subject: 'lendlease',
+      displayName: 'Georgia Mitchell · Urban Regeneration Planner, Brisbane',
+      rating: 4,
+      body: 'Thoughtful precinct master-planning and low-embodied-carbon structural specifications across mixed-use developments.',
+      mine: false,
+      createdAt: '2026-11-03T16:20:00.000Z'
+    },
+    {
+      id: 'seed-130',
+      kind: 'employee',
+      subject: 'hansen-yuncken',
+      displayName: 'Jack Thompson · Clinical Project Engineer, Adelaide',
+      rating: 5,
+      body: 'Collaborative, people-first culture with deep experience delivering complex hospitals and university research buildings.',
+      mine: false,
+      createdAt: '2026-12-01T11:15:00.000Z'
+    },
+    {
+      id: 'seed-131',
+      kind: 'employee',
+      subject: 'hansen-yuncken',
+      displayName: 'Chloe Edwards · Education Build Coordinator, Sydney',
+      rating: 5,
+      body: 'Consistent executive support and straightforward subcontractor governance across tertiary campus projects.',
+      mine: false,
+      createdAt: '2026-11-16T08:45:00.000Z'
+    },
+    {
+      id: 'seed-132',
+      kind: 'employee',
+      subject: 'hansen-yuncken',
+      displayName: 'Ryan Cooper · Commercial Estimator, Melbourne',
+      rating: 4,
+      body: 'Reliable estimating discipline and practical constructability reviews during early contractor involvement.',
+      mine: false,
+      createdAt: '2026-10-28T14:20:00.000Z'
+    },
+    {
+      id: 'seed-133',
+      kind: 'employee',
+      subject: 'mcconnell-dowell',
+      displayName: 'Samira Patel · Marine Piling Engineer, Melbourne',
+      rating: 5,
+      body: 'Creative marine engineering solutions on complex jetties, coastal bridges, and port berth upgrades.',
+      mine: false,
+      createdAt: '2026-11-27T10:30:00.000Z'
+    },
+    {
+      id: 'seed-134',
+      kind: 'employee',
+      subject: 'mcconnell-dowell',
+      displayName: 'Tom Wilson · Rail & Pipeline Superintendent, Perth',
+      rating: 4,
+      body: 'Strong self-perform civil crews and practical safety leadership across remote pipeline and rail packages.',
+      mine: false,
+      createdAt: '2026-11-11T15:05:00.000Z'
+    },
+    {
+      id: 'seed-135',
+      kind: 'employee',
+      subject: 'mcconnell-dowell',
+      displayName: 'Alistair Grant · Bridge Structures Lead, Auckland',
+      rating: 5,
+      body: 'Experienced specialist bridge and marine teams that handle challenging tidal and geotechnical conditions cleanly.',
+      mine: false,
+      createdAt: '2026-10-24T12:15:00.000Z'
+    },
+    {
+      id: 'seed-136',
+      kind: 'employee',
+      subject: 'nesma',
+      displayName: 'Tariq Al-Ghamdi · Industrial EPC Manager, Al Khobar',
+      rating: 5,
+      body: 'Extensive capabilities across oil, gas, and industrial plant construction with strict Saudi Aramco-aligned HSE standards.',
+      mine: false,
+      createdAt: '2026-12-03T13:20:00.000Z'
+    },
+    {
+      id: 'seed-137',
+      kind: 'employee',
+      subject: 'nesma',
+      displayName: 'Nasser Al-Otaibi · Civil Infrastructure Lead, Riyadh',
+      rating: 4,
+      body: 'Strong local workforce mobilisation and reliable procurement across large-scale utilities and building programmes.',
+      mine: false,
+      createdAt: '2026-11-18T09:50:00.000Z'
+    },
+    {
+      id: 'seed-138',
+      kind: 'employee',
+      subject: 'nesma',
+      displayName: 'Imran Siddiqui · QA/QC Piping Lead, Jubail',
+      rating: 4,
+      body: 'Disciplined welding and mechanical inspection regimes on major petrochemical and industrial facilities.',
+      mine: false,
+      createdAt: '2026-10-29T16:10:00.000Z'
+    },
+    {
+      id: 'seed-139',
+      kind: 'employee',
+      subject: 'al-bawani',
+      displayName: 'Abdullah Al-Shahrani · Data Centre MEP Lead, Riyadh',
+      rating: 5,
+      body: 'Fast-growing hyperscale data centre and hospital delivery teams with strong client alignment across Saudi Arabia.',
+      mine: false,
+      createdAt: '2026-11-30T11:40:00.000Z'
+    },
+    {
+      id: 'seed-140',
+      kind: 'employee',
+      subject: 'al-bawani',
+      displayName: 'Yasser Al-Harbi · Stadium Structural Coordinator, Riyadh',
+      rating: 4,
+      body: 'Ambitious sporting and healthcare builds with responsive senior management and accelerating BIM adoption.',
+      mine: false,
+      createdAt: '2026-11-13T14:25:00.000Z'
+    },
+    {
+      id: 'seed-141',
+      kind: 'employee',
+      subject: 'al-bawani',
+      displayName: 'Omar Al-Zahrani · Commercial Commissioning Lead, Jeddah',
+      rating: 5,
+      body: 'Clean MEP testing and commissioning workflows across specialist medical cities and commercial towers.',
+      mine: false,
+      createdAt: '2026-10-22T10:15:00.000Z'
+    },
+    {
+      id: 'seed-142',
+      kind: 'employee',
+      subject: 'khansaheb',
+      displayName: 'Bilal Mansoor · Hospitality Fit-Out PM, Dubai',
+      rating: 5,
+      body: 'Long-standing Dubai contractor with top-tier finishing quality on five-star hotels, resorts, and commercial spaces.',
+      mine: false,
+      createdAt: '2026-12-01T15:30:00.000Z'
+    },
+    {
+      id: 'seed-143',
+      kind: 'employee',
+      subject: 'khansaheb',
+      displayName: 'Rami Haddad · Civil Roads Engineer, Dubai',
+      rating: 4,
+      body: 'Stable, long-tenured engineering teams and dependable traffic-management execution on urban civil contracts.',
+      mine: false,
+      createdAt: '2026-11-15T12:00:00.000Z'
+    },
+    {
+      id: 'seed-144',
+      kind: 'employee',
+      subject: 'khansaheb',
+      displayName: 'Leila Khoury · Commercial Quantity Surveyor, Dubai',
+      rating: 5,
+      body: 'Fair commercial governance and prompt subcontractor payment cycles compared with regional peers.',
+      mine: false,
+      createdAt: '2026-10-26T09:40:00.000Z'
+    },
+    {
+      id: 'seed-145',
+      kind: 'employee',
+      subject: 'dutco',
+      displayName: 'Vikram Menon · Marine & Port Civil Engineer, Dubai',
+      rating: 5,
+      body: 'Decades of port quay-wall, dredging, and highway interchange expertise anchored by experienced civil crews.',
+      mine: false,
+      createdAt: '2026-11-26T10:50:00.000Z'
+    },
+    {
+      id: 'seed-146',
+      kind: 'employee',
+      subject: 'dutco',
+      displayName: 'Saeed Al-Suwaidi · Highway Structures Lead, Dubai',
+      rating: 4,
+      body: 'Solid execution on arterial road bridges and utility corridors with clear site safety supervision.',
+      mine: false,
+      createdAt: '2026-11-10T14:15:00.000Z'
+    },
+    {
+      id: 'seed-147',
+      kind: 'employee',
+      subject: 'dutco',
+      displayName: 'Deepak Nair · Commercial Building QA, Abu Dhabi',
+      rating: 4,
+      body: 'Dependable structural concrete quality and steady scheduling across commercial and civil packages.',
+      mine: false,
+      createdAt: '2026-10-19T11:05:00.000Z'
+    },
+    {
+      id: 'seed-148',
+      kind: 'employee',
+      subject: 'taisei',
+      displayName: 'Kazuki Watanabe · Shield Tunnel Engineer, Tokyo',
+      rating: 5,
+      body: 'World-class automated shield tunnelling and ultra-high-rise seismic engineering backed by deep R&D labs.',
+      mine: false,
+      createdAt: '2026-12-07T08:25:00.000Z'
+    },
+    {
+      id: 'seed-149',
+      kind: 'employee',
+      subject: 'taisei',
+      displayName: 'Yumi Tanaka · Net-Zero Building Architect, Tokyo',
+      rating: 5,
+      body: 'Leading ZEB (Zero Energy Building) facade and MEP integration across urban high-rise redevelopments.',
+      mine: false,
+      createdAt: '2026-11-22T13:10:00.000Z'
+    },
+    {
+      id: 'seed-150',
+      kind: 'employee',
+      subject: 'taisei',
+      displayName: 'Daichi Mori · Industrial Plant Coordinator, Nagoya',
+      rating: 4,
+      body: 'Meticulous quality assurance and cleanroom scheduling on precision industrial builds.',
+      mine: false,
+      createdAt: '2026-11-01T16:45:00.000Z'
+    },
+    {
+      id: 'seed-151',
+      kind: 'employee',
+      subject: 'hyundai-ec',
+      displayName: 'Min-Jun Park · Power Plant EPC Lead, Seoul',
+      rating: 5,
+      body: 'Formidable global EPC execution across nuclear, combined-cycle power plants, and mega-bridge infrastructure.',
+      mine: false,
+      createdAt: '2026-12-06T09:35:00.000Z'
+    },
+    {
+      id: 'seed-152',
+      kind: 'employee',
+      subject: 'hyundai-ec',
+      displayName: 'Ji-Hoon Kim · High-Rise Structural Engineer, Seoul',
+      rating: 4,
+      body: 'Fast-paced project schedules supported by strong modular fabrication and overseas site logistics.',
+      mine: false,
+      createdAt: '2026-11-20T11:55:00.000Z'
+    },
+    {
+      id: 'seed-153',
+      kind: 'employee',
+      subject: 'hyundai-ec',
+      displayName: 'Seo-Yeon Choi · Infrastructure Controls Lead, Busan',
+      rating: 5,
+      body: 'Strong cost and schedule discipline across overseas marine, rail, and industrial energy contracts.',
+      mine: false,
+      createdAt: '2026-11-02T15:20:00.000Z'
+    },
+    {
+      id: 'seed-154',
+      kind: 'employee',
+      subject: 'samsung-cnt',
+      displayName: 'Hyun-Woo Lee · Supertall Core Specialist, Seoul',
+      rating: 5,
+      body: 'Unmatched supertall skyscraper engineering and ultra-clean semiconductor fab construction tolerances.',
+      mine: false,
+      createdAt: '2026-12-08T10:05:00.000Z'
+    },
+    {
+      id: 'seed-155',
+      kind: 'employee',
+      subject: 'samsung-cnt',
+      displayName: 'Soo-Jin Kang · Power & Energy MEP Lead, Suwon',
+      rating: 5,
+      body: 'Rigorous global safety culture and modular cleanroom/power-plant pre-assembly workflows.',
+      mine: false,
+      createdAt: '2026-11-23T14:40:00.000Z'
+    },
+    {
+      id: 'seed-156',
+      kind: 'employee',
+      subject: 'samsung-cnt',
+      displayName: 'Tae-Hyun Jung · Advanced Fab Controls, Pyeongtaek',
+      rating: 4,
+      body: 'High-intensity cleanroom delivery milestones backed by sophisticated 4D BIM and supply-chain tracking.',
+      mine: false,
+      createdAt: '2026-11-05T12:30:00.000Z'
+    },
+    {
+      id: 'seed-157',
+      kind: 'employee',
+      subject: 'penta-ocean',
+      displayName: 'Kenta Nakamura · Marine Reclamation Lead, Yokohama',
+      rating: 5,
+      body: 'Japan’s benchmark marine contractor with specialised dredging vessels and deepwater port construction expertise.',
+      mine: false,
+      createdAt: '2026-12-03T11:25:00.000Z'
+    },
+    {
+      id: 'seed-158',
+      kind: 'employee',
+      subject: 'penta-ocean',
+      displayName: 'Aiko Fujita · Offshore & Coastal Engineer, Tokyo',
+      rating: 5,
+      body: 'Strong technical depth in offshore wind foundations, coastal breakwaters, and Singapore port expansions.',
+      mine: false,
+      createdAt: '2026-11-18T15:50:00.000Z'
+    },
+    {
+      id: 'seed-159',
+      kind: 'employee',
+      subject: 'penta-ocean',
+      displayName: 'Shunpei Yoshida · Railway Civil Engineer, Osaka',
+      rating: 4,
+      body: 'Steady execution across underground station boxes, marine viaducts, and urban civil packages.',
+      mine: false,
+      createdAt: '2026-10-27T09:15:00.000Z'
     }
   ];
 
@@ -1168,13 +1618,12 @@ const readerReviews = (function () {
   let cachedAll = loadAll();
 
   function loadAll() {
+    let mine = [];
     try {
       const saved = JSON.parse(localStorage.getItem(storageKey) || '[]');
-      if (Array.isArray(saved) && saved.length) {
-        return saved.slice().sort((a, b) => String(b.createdAt || '').localeCompare(String(a.createdAt || '')));
-      }
+      if (Array.isArray(saved)) mine = saved.filter(r => r && r.mine);
     } catch { /* ignore */ }
-    return seedReviews.slice().sort((a, b) => String(b.createdAt || '').localeCompare(String(a.createdAt || '')));
+    return [...mine, ...seedReviews].sort((a, b) => String(b.createdAt || '').localeCompare(String(a.createdAt || '')));
   }
 
   function saveAll(items) {
@@ -1207,7 +1656,7 @@ const readerReviews = (function () {
 
   function initials(name) {
     const parts = String(name || '').trim().split(/\s+/).filter(Boolean);
-    if (!parts.length) return 'BS';
+    if (!parts.length) return 'VS';
     if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
     return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
   }
