@@ -601,7 +601,7 @@
       : `<div class="facts">
           <h2>Dispatch overview</h2>
           <dl>
-            <div><dt>Partner</dt><dd>${esc(s.companyLabel || 'Clark Asia')}</dd></div>
+            <div><dt>Partner</dt><dd>${esc(s.companyLabel || 'Clark Construction')}</dd></div>
             <div><dt>Programme</dt><dd>${esc(s.programme || 'AMRUT 2.0 · MoHUA')}</dd></div>
             <div><dt>Focus</dt><dd>${esc(s.focus || 'BIM, Digital Twin & Water Security')}</dd></div>
             <div><dt>Category</dt><dd>${esc(s.tag)}</dd></div>
